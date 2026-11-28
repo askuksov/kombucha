@@ -7,15 +7,10 @@ struct MenuBarLabel: View {
     @Environment(\.openWindow) private var openWindow
     @Environment(\.openSettings) private var openSettings
 
-    private func image(for symbol: MenuBarSymbol) -> Image {
-        if let asset = symbol.assetName { return Image(asset) }
-        return Image(systemName: symbol.systemSymbolName ?? "questionmark")
-    }
-
     var body: some View {
-        let symbol = MenuBarSymbol.symbol(snapshot: model.snapshot, supported: model.verdict == .supported)
+        let icon = MenuBarIcon.make(snapshot: model.snapshot, supported: model.verdict == .supported)
         HStack(spacing: 2) {
-            image(for: symbol)
+            Image(nsImage: MenuBarIconImage.make(icon))
                 .renderingMode(.template)
             if showPercentage, let snapshot = model.snapshot {
                 Text(Copy.percent(snapshot.displayLevel))

@@ -26,19 +26,3 @@ private func controls(onAC: Bool = true, charging: Bool = false, protection: Boo
         #expect(NSImage(systemSymbolName: badge.symbol, accessibilityDescription: nil) != nil)
     }
 }
-
-@Test(arguments: [MenuBarSymbol.resting, .charging, .fullCharge, .onBattery, .blocked])
-func everyMenuBarSymbolHasItsImage(symbol: MenuBarSymbol) throws {
-    // The test host is the app, so the asset catalog is the app's.
-    let image = NSImage(named: try #require(symbol.assetName))
-    #expect(image != nil)
-    #expect(image?.isTemplate == true)
-}
-
-@Test func theHeatSymbolIsASystemSymbolWithoutAnAsset() {
-    #expect(MenuBarSymbol.heatPaused.assetName == nil)
-    let name = MenuBarSymbol.heatPaused.systemSymbolName
-    #expect(name == "thermometer.medium")
-    #expect(name.flatMap { NSImage(systemSymbolName: $0, accessibilityDescription: nil) } != nil)
-    #expect(MenuBarSymbol.resting.systemSymbolName == nil)
-}

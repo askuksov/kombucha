@@ -27,22 +27,3 @@ struct StatusBadge: Equatable {
         }
     }
 }
-
-extension MenuBarSymbol {
-    /// The asset-catalog image; nil for a symbol that is drawn from an SF Symbol.
-    var assetName: String? {
-        switch self {
-        case .resting: "menubar.resting"
-        case .charging: "menubar.charging"
-        case .fullCharge: "menubar.fullCharge"
-        case .onBattery: "menubar.onBattery"
-        case .blocked: "menubar.blocked"
-        case .heatPaused: nil
-        }
-    }
-
-    /// The SF Symbol of a symbol that has no asset-catalog image yet; a custom image can replace it later.
-    var systemSymbolName: String? {
-        self == .heatPaused ? "thermometer.medium" : nil
-    }
-}

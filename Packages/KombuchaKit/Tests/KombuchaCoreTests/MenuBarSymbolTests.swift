@@ -38,7 +38,7 @@ private func expectedSymbol(mode: Mode, mayManage: Bool, supported: Bool) -> Men
     case .fullCharge, .protectionOff: return .fullCharge
     case .onBattery: return .onBattery
     case .heatPaused: return mayManage ? .heatPaused : .blocked
-    case .discharging: return mayManage ? .onBattery : .blocked
+    case .discharging: return mayManage ? .discharging : .blocked
     }
 }
 

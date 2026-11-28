@@ -185,6 +185,7 @@ enum Copy {
     static var maximumCapacity: String { String(localized: "Maximum Capacity") }
     static var fullChargeCapacity: String { String(localized: "Full Charge Capacity") }
     static var designCapacity: String { String(localized: "Design Capacity") }
+    static var manufacturedLabel: String { String(localized: "Manufactured") }
     static var conditionLabel: String { String(localized: "Condition") }
     static var temperatureLabel: String { String(localized: "Temperature") }
     static var voltageLabel: String { String(localized: "Voltage") }
@@ -213,6 +214,24 @@ enum Copy {
         guard let wattHours else { return String(localized: "\(mAh) mAh") }
         let wh = wattHours.formatted(.number.grouping(.automatic).locale(locale))
         return String(localized: "\(mAh) mAh · \(wh) Wh")
+    }
+
+    /// Month and year, then the age in whole calendar days from the day it was made; under a month in days.
+    static func manufactured(_ made: BatteryManufactureDate, now: Date = .now,
+                             locale: Locale = .current, timeZone: TimeZone = .current) -> String {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = timeZone
+        calendar.locale = locale
+        let madeDate = made.date(in: timeZone)
+        let date = madeDate.formatted(Date.FormatStyle(locale: locale, calendar: calendar, timeZone: timeZone)
+            .month(.abbreviated).year())
+        let start = calendar.startOfDay(for: madeDate)
+        let end = max(start, calendar.startOfDay(for: now))
+        let span = calendar.dateComponents([.year, .month], from: start, to: end)
+        let fields: Set<Date.ComponentsFormatStyle.Field> = span.year == 0 && span.month == 0 ? [.day] : [.year, .month]
+        let age = (start..<end).formatted(.components(style: .abbreviated, fields: fields)
+            .locale(locale).calendar(calendar))
+        return String(localized: "\(date) · \(age)")
     }
 
     static func condition(_ condition: BatteryHealth.Condition) -> String {

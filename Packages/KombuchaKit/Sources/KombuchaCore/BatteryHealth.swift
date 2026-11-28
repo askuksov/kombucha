@@ -1,3 +1,5 @@
+import Foundation
+
 /// Raw values read from the `AppleSmartBattery` registry node.
 public struct BatteryRegistryValues: Sendable {
     public var cycleCount: Int?
@@ -8,6 +10,8 @@ public struct BatteryRegistryValues: Sendable {
     public var voltage: Int?
     /// Cells in series, counted from `BatteryData` → `CellVoltage`.
     public var cellCount: Int?
+    /// `BatteryData` → `ManufactureDate`, undecoded.
+    public var manufactureDate: Int?
 
     public init(cycleCount: Int? = nil,
                 designCapacity: Int? = nil,
@@ -15,7 +19,8 @@ public struct BatteryRegistryValues: Sendable {
                 permanentFailureStatus: Int? = nil,
                 temperature: Int? = nil,
                 voltage: Int? = nil,
-                cellCount: Int? = nil) {
+                cellCount: Int? = nil,
+                manufactureDate: Int? = nil) {
         self.cycleCount = cycleCount
         self.designCapacity = designCapacity
         self.nominalChargeCapacity = nominalChargeCapacity
@@ -23,6 +28,7 @@ public struct BatteryRegistryValues: Sendable {
         self.temperature = temperature
         self.voltage = voltage
         self.cellCount = cellCount
+        self.manufactureDate = manufactureDate
     }
 }
 
@@ -39,6 +45,8 @@ public struct BatteryHealth: Equatable, Sendable {
     public let fullChargeCapacityMAh: Int
     public let designCapacityMAh: Int
     public let cellCount: Int?
+    /// Nil when the registry gives no date or one that cannot be trusted.
+    public let manufactureDate: BatteryManufactureDate?
 
     /// The registry publishes no nominal pack voltage; a typical Li-ion cell nominal stands in, so Wh is an estimate.
     static let nominalCellVolts = 3.85
@@ -50,7 +58,8 @@ public struct BatteryHealth: Equatable, Sendable {
          voltageVolts: Double,
          fullChargeCapacityMAh: Int,
          designCapacityMAh: Int,
-         cellCount: Int?) {
+         cellCount: Int?,
+         manufactureDate: BatteryManufactureDate?) {
         self.cycleCount = cycleCount
         self.maximumCapacityPercent = maximumCapacityPercent
         self.condition = condition
@@ -59,6 +68,7 @@ public struct BatteryHealth: Equatable, Sendable {
         self.fullChargeCapacityMAh = fullChargeCapacityMAh
         self.designCapacityMAh = designCapacityMAh
         self.cellCount = cellCount
+        self.manufactureDate = manufactureDate
     }
 
     public var fullChargeEnergyWh: Int? { energyWh(fullChargeCapacityMAh) }
@@ -72,7 +82,10 @@ public struct BatteryHealth: Equatable, Sendable {
 
     /// A missing key, a negative value or a zero design capacity yields nil, never a zero;
     /// so does a nominal capacity large enough to overflow the ×100 multiplication.
-    public static func derive(_ values: BatteryRegistryValues) -> BatteryHealth? {
+    /// A bad manufacture date leaves only that field nil.
+    public static func derive(_ values: BatteryRegistryValues,
+                              today: Date = .now,
+                              timeZone: TimeZone = .current) -> BatteryHealth? {
         guard let cycleCount = values.cycleCount, cycleCount >= 0,
               let designCapacity = values.designCapacity, designCapacity > 0,
               let nominal = values.nominalChargeCapacity, nominal >= 0, nominal <= Int.max / 100,
@@ -87,6 +100,9 @@ public struct BatteryHealth: Equatable, Sendable {
                              voltageVolts: Double(voltage) / 1000,
                              fullChargeCapacityMAh: nominal,
                              designCapacityMAh: designCapacity,
-                             cellCount: values.cellCount)
+                             cellCount: values.cellCount,
+                             manufactureDate: values.manufactureDate.flatMap {
+                                 BatteryManufactureDate.decode($0, today: today, timeZone: timeZone)
+                             })
     }
 }

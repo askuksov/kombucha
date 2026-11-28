@@ -120,6 +120,46 @@ func everyFailureHasItsSentence(failure: ActionFailure, sentence: String) {
     #expect(Copy.capacity(milliampHours: 8579, wattHours: nil, locale: english) == "8,579 mAh")
 }
 
+private let kyiv = TimeZone(identifier: "Europe/Kyiv")!
+
+private func kyivDate(_ year: Int, _ month: Int, _ day: Int, hour: Int = 12, minute: Int = 0) -> Date {
+    var calendar = Calendar(identifier: .gregorian)
+    calendar.timeZone = kyiv
+    return calendar.date(from: DateComponents(year: year, month: month, day: day, hour: hour, minute: minute))!
+}
+
+private func manufactured(_ year: Int, _ month: Int, _ day: Int, now: Date = kyivDate(2026, 11, 28)) -> String {
+    Copy.manufactured(BatteryManufactureDate(year: year, month: month, day: day), now: now,
+                      locale: Locale(identifier: "en_US"), timeZone: kyiv)
+}
+
+@Test func theManufactureRowReadsMonthYearAndAge() {
+    #expect(manufactured(2025, 1, 20) == "Jan 2025 · 1 yr, 10 mths")
+    #expect(manufactured(2022, 9, 21) == "Sep 2022 · 4 yrs, 2 mths")
+    #expect(manufactured(2024, 11, 28) == "Nov 2024 · 2 yrs")
+}
+
+@Test func aYoungBatteryShowsDays() {
+    #expect(manufactured(2026, 11, 16) == "Nov 2026 · 12 days")
+    #expect(manufactured(2026, 11, 28) == "Nov 2026 · 0 days")
+}
+
+@Test func theAgeIsCountedFromTheDay() {
+    // Half an hour after midnight a whole month has passed; counting from noon would give 30 days.
+    #expect(manufactured(2026, 10, 20, now: kyivDate(2026, 11, 20, hour: 0, minute: 30)) == "Oct 2026 · 1 mth")
+}
+
+@Test func everyManufactureStringIsInTheCatalog() throws {
+    #expect(Copy.manufacturedLabel == "Manufactured")
+    let url = URL(filePath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
+        .appending(path: "Kombucha/Resources/Localizable.xcstrings")
+    let catalog = try JSONSerialization.jsonObject(with: Data(contentsOf: url)) as? [String: Any]
+    let strings = try #require(catalog?["strings"] as? [String: Any])
+    for key in ["Manufactured", "%@ · %@"] {
+        #expect(strings[key] != nil, "missing from the catalog: \(key)")
+    }
+}
+
 @Test func theVersionLineNamesTheVersionOnly() {
     #expect(Copy.version("1.0.0") == "Version 1.0.0")
 }

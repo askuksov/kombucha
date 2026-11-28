@@ -53,3 +53,13 @@ import Testing
     #expect(BatteryHealthReader.adapterPresent(from: [:]) == nil)
     #expect(BatteryHealthReader.adapterPresent(from: ["AdapterDetails": "140 W"]) == nil)
 }
+
+@Test func theManufactureDateIsReadFromBatteryData() {
+    #expect(BatteryHealthReader.manufactureDate(from: ["BatteryData": ["ManufactureDate": 52992131740467]]) == 52992131740467)
+    #expect(BatteryHealthReader.manufactureDate(from: [:]) == nil)
+    // The top-level key is gone since Big Sur and held another format; it is not the source.
+    #expect(BatteryHealthReader.manufactureDate(from: ["ManufactureDate": 52992131740467]) == nil)
+    #expect(BatteryHealthReader.manufactureDate(from: ["BatteryData": ["ManufactureDate": "021033"]]) == nil)
+    #expect(BatteryHealthReader.values(from: ["BatteryData": ["ManufactureDate": 52992131740467]]).manufactureDate
+            == 52992131740467)
+}

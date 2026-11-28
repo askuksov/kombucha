@@ -35,7 +35,14 @@ enum BatteryHealthReader {
                               permanentFailureStatus: properties["PermanentFailureStatus"] as? Int,
                               temperature: properties["Temperature"] as? Int,
                               voltage: properties["Voltage"] as? Int,
-                              cellCount: cellCount(from: properties))
+                              cellCount: cellCount(from: properties),
+                              manufactureDate: manufactureDate(from: properties))
+    }
+
+    /// The raw `BatteryData` → `ManufactureDate`; the top-level key of the same name is not used.
+    static func manufactureDate(from properties: [String: Any]) -> Int? {
+        guard let data = properties["BatteryData"] as? [String: Any] else { return nil }
+        return data["ManufactureDate"] as? Int
     }
 
     /// One `CellVoltage` entry per cell in series; nil when the array is missing or empty.

@@ -25,6 +25,9 @@ struct BatteryTab: View {
                     LabeledContent(Copy.designCapacity,
                                    value: Copy.capacity(milliampHours: health.designCapacityMAh,
                                                         wattHours: health.designEnergyWh))
+                    if let made = health.manufactureDate {
+                        LabeledContent(Copy.manufacturedLabel, value: Copy.manufactured(made))
+                    }
                     LabeledContent(Copy.conditionLabel, value: Copy.condition(health.condition))
                     LabeledContent(Copy.temperatureLabel, value: Copy.temperature(health.temperatureCelsius))
                     LabeledContent(Copy.voltageLabel, value: Copy.voltage(health.voltageVolts))

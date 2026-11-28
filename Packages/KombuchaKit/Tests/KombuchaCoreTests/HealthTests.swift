@@ -1,3 +1,4 @@
+import Foundation
 import KombuchaCore
 import Testing
 
@@ -7,14 +8,16 @@ private func values(cycleCount: Int? = 142,
                     permanentFailureStatus: Int? = 0,
                     temperature: Int? = 3012,
                     voltage: Int? = 12634,
-                    cellCount: Int? = 3) -> BatteryRegistryValues {
+                    cellCount: Int? = 3,
+                    manufactureDate: Int? = nil) -> BatteryRegistryValues {
     BatteryRegistryValues(cycleCount: cycleCount,
                           designCapacity: designCapacity,
                           nominalChargeCapacity: nominalChargeCapacity,
                           permanentFailureStatus: permanentFailureStatus,
                           temperature: temperature,
                           voltage: voltage,
-                          cellCount: cellCount)
+                          cellCount: cellCount,
+                          manufactureDate: manufactureDate)
 }
 
 @Test func aCompleteReadingIsDerived() throws {
@@ -86,4 +89,26 @@ func theCapacityPercentFloors(designCapacity: Int, nominal: Int, expected: Int) 
     let warm = try #require(BatteryHealth.derive(values(temperature: 4150, voltage: 8500)))
     #expect(warm.temperatureCelsius == 41.5)
     #expect(warm.voltageVolts == 8.5)
+}
+
+private let kyiv = TimeZone(identifier: "Europe/Kyiv")!
+private let november28: Date = {
+    var calendar = Calendar(identifier: .gregorian)
+    calendar.timeZone = kyiv
+    return calendar.date(from: DateComponents(year: 2026, month: 11, day: 28, hour: 12))!
+}()
+
+@Test func theManufactureDateIsDecoded() throws {
+    let health = try #require(BatteryHealth.derive(values(manufactureDate: 52992131740467),
+                                                   today: november28, timeZone: kyiv))
+    #expect(health.manufactureDate == BatteryManufactureDate(year: 2025, month: 1, day: 20))
+}
+
+@Test func aBadManufactureDateLeavesTheRestOfTheHealth() throws {
+    // Missing, not six digits, and 2026-11-29 (the day after "today").
+    for raw in [nil, 0, 0x3932_3131_3433] as [Int?] {
+        let health = try #require(BatteryHealth.derive(values(manufactureDate: raw), today: november28, timeZone: kyiv))
+        #expect(health.manufactureDate == nil)
+        #expect(health.cycleCount == 142)
+    }
 }

@@ -68,6 +68,24 @@
             "state" : "translated",
             "value" : "%@ V"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ V"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ V"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ V"
+          }
         }
       }
     },
@@ -134,6 +152,24 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ W"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ W"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ W"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ W"
@@ -208,6 +244,24 @@
             "state" : "translated",
             "value" : "%@ 正在執行"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ działa"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ çalışıyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ is actief"
+          }
         }
       }
     },
@@ -274,6 +328,24 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °C"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °C"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °C"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ °C"
@@ -348,6 +420,24 @@
             "state" : "translated",
             "value" : "%lld 天"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld d"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld g"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld d"
+          }
         }
       }
     },
@@ -418,6 +508,24 @@
             "state" : "translated",
             "value" : "%lld 小時"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld godz."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld sa"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld u"
+          }
         }
       }
     },
@@ -487,6 +595,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld 分鐘"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld min"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld dk"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld min"
           }
         }
       }
@@ -606,6 +732,72 @@
               }
             }
           }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld procent"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld procent"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld procent"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld procent"
+                }
+              }
+            }
+          }
+        },
+        "tr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "yüzde %lld"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "yüzde %lld"
+                }
+              }
+            }
+          }
+        },
+        "nl" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld procent"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld procent"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -672,6 +864,24 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%%%lld"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld%%"
@@ -746,6 +956,24 @@
             "state" : "translated",
             "value" : "%1$lld–%2$lld%%"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld–%2$lld%%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%%%1$lld–%2$lld"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld–%2$lld%%"
+          }
         }
       }
     },
@@ -815,6 +1043,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "30 天"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 dni"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 gün"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 dagen"
           }
         }
       }
@@ -886,6 +1132,24 @@
             "state" : "translated",
             "value" : "7 天"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 dni"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 gün"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 dagen"
+          }
         }
       }
     },
@@ -955,6 +1219,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "關於"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Informacje"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hakkında"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info"
           }
         }
       }
@@ -1026,6 +1308,24 @@
             "state" : "translated",
             "value" : "電源轉接器"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zasilacz"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adaptör"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adapter"
+          }
         }
       }
     },
@@ -1095,6 +1395,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "允許通知"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zezwól na powiadomienia"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildirimlere İzin Ver"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sta meldingen toe"
           }
         }
       }
@@ -1166,6 +1484,24 @@
             "state" : "translated",
             "value" : "你執行的 App。不顯示系統程序。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uruchomione aplikacje. Procesy systemowe nie są wyświetlane."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çalıştırdığınız uygulamalar. Sistem işlemleri gösterilmez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps die je gebruikt. Systeemprocessen worden niet getoond."
+          }
         }
       }
     },
@@ -1235,6 +1571,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電池"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bateria"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterij"
           }
         }
       }
@@ -1306,6 +1660,24 @@
             "state" : "translated",
             "value" : "電池健康度"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kondycja baterii"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil Sağlığı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterijconditie"
+          }
         }
       }
     },
@@ -1375,6 +1747,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電池保護"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ochrona baterii"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil Koruması"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterijbescherming"
           }
         }
       }
@@ -1446,6 +1836,24 @@
             "state" : "translated",
             "value" : "電池靜置"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odpoczynek baterii"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil Dinlenmesi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterijrust"
+          }
         }
       }
     },
@@ -1515,6 +1923,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電池靜置 %1$@（共記錄 %2$@）"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odpoczynek baterii: %1$@ z zapisanych %2$@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil Dinlenmesi: kaydedilen %2$@ içinde %1$@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterijrust: %1$@ van %2$@ geregistreerd"
           }
         }
       }
@@ -1586,6 +2012,24 @@
             "state" : "translated",
             "value" : "電池靜置：Mac 直接由電源轉接器供電，沒有電流流經電芯。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odpoczynek baterii: Mac działa bezpośrednio z zasilacza, a przez ogniwo nie płynie prąd."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil Dinlenmesi: Mac'iniz doğrudan adaptörden çalışır ve hücreden akım geçmez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterijrust: je Mac werkt rechtstreeks op de adapter en er loopt geen stroom door de cel."
+          }
         }
       }
     },
@@ -1655,6 +2099,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電池狀態"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stan baterii"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil Durumu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterijstatus"
           }
         }
       }
@@ -1726,6 +2188,24 @@
             "state" : "translated",
             "value" : "電池電量 %1$lld%%"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bateria: %1$lld%%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil düzeyi: %%%1$lld"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterij op %1$lld%%"
+          }
         }
       }
     },
@@ -1795,6 +2275,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電池電量 %1$lld%%。%2$@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bateria: %1$lld%%. %2$@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil düzeyi: %%%1$lld. %2$@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterij op %1$lld%%. %2$@"
           }
         }
       }
@@ -1866,6 +2364,24 @@
             "state" : "translated",
             "value" : "電池容量下降"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pojemność baterii spadła"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil kapasitesi düştü"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterijcapaciteit gedaald"
+          }
         }
       }
     },
@@ -1935,6 +2451,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "適用於 macOS 的電池充電限制"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limit ładowania baterii dla macOS"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS için pil şarjı sınırlama"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterijlaadlimiet voor macOS"
           }
         }
       }
@@ -2006,6 +2540,24 @@
             "state" : "translated",
             "value" : "電池過熱"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bateria jest gorąca"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil sıcak"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterij is heet"
+          }
         }
       }
     },
@@ -2075,6 +2627,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電池保護已恢復"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ochrona baterii wznowiona"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil koruması yeniden başladı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterijbescherming hervat"
           }
         }
       }
@@ -2146,6 +2716,24 @@
             "state" : "translated",
             "value" : "電池保護已停止"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ochrona baterii zatrzymana"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil koruması durdu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batterijbescherming gestopt"
+          }
         }
       }
     },
@@ -2215,6 +2803,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在停止與恢復充電的電量之間，電池處於靜置狀態：Mac 直接由電源轉接器供電，沒有電流流經電芯。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Między progiem zatrzymania a progiem wznowienia bateria odpoczywa: Mac działa bezpośrednio z zasilacza, a przez ogniwo nie płynie prąd."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durdurma ve sürdürme düzeyleri arasında pil dinlenir: Mac'iniz doğrudan adaptörden çalışır ve hücreden akım geçmez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tussen je stop- en hervatniveau rust de batterij: je Mac werkt rechtstreeks op de adapter en er loopt geen stroom door de cel."
           }
         }
       }
@@ -2286,6 +2892,24 @@
             "state" : "translated",
             "value" : "充電輔助程式"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Program pomocniczy ładowania"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj Yardımcısı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laadhulpprogramma"
+          }
         }
       }
     },
@@ -2355,6 +2979,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "充電上限"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limit ładowania"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj Sınırı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laadlimiet"
           }
         }
       }
@@ -2426,6 +3068,24 @@
             "state" : "translated",
             "value" : "電量"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poziom naładowania"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj düzeyi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laadniveau"
+          }
         }
       }
     },
@@ -2495,6 +3155,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "充電上限未生效"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limit ładowania nie jest utrzymywany"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj sınırı korunamıyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laadlimiet wordt niet aangehouden"
           }
         }
       }
@@ -2566,6 +3244,24 @@
             "state" : "translated",
             "value" : "單次充電至 100%"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naładuj jednorazowo do 100%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bir Kez %100 Şarj Et"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laad eenmalig op tot 100%"
+          }
         }
       }
     },
@@ -2635,6 +3331,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在充電"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ładowanie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj oluyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opladen"
           }
         }
       }
@@ -2706,6 +3420,24 @@
             "state" : "translated",
             "value" : "正在完全充電至 100%。接上電源期間，電池會維持在滿電壓。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ładowanie aż do 100%. Po podłączeniu zasilacza bateria pozostaje pod pełnym napięciem."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%100'e kadar şarj ediliyor. Adaptöre bağlıyken pil tam voltajda kalır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Er wordt volledig tot 100% opgeladen. Aangesloten blijft de batterij op volle spanning."
+          }
         }
       }
     },
@@ -2775,6 +3507,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "充電已暫停"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ładowanie wstrzymane"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj duraklatıldı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opladen gepauzeerd"
           }
         }
       }
@@ -2846,6 +3596,24 @@
             "state" : "translated",
             "value" : "充電已暫停：電池過熱"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ładowanie wstrzymane: bateria jest gorąca"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj duraklatıldı: pil sıcak"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opladen gepauzeerd: batterij is heet"
+          }
         }
       }
     },
@@ -2915,6 +3683,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在充電至 100%"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ładowanie do 100%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%100'e şarj ediliyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opladen tot 100%"
           }
         }
       }
@@ -2986,6 +3772,24 @@
             "state" : "translated",
             "value" : "正在充電至 100%：拔除電源後還原"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ładowanie do 100%: do odłączenia zasilacza"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%100'e şarj: adaptör çıkınca biter"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opladen tot 100%: stopt bij loskoppelen"
+          }
         }
       }
     },
@@ -3055,6 +3859,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在充電：補充至 %lld%%"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ładowanie: doładowanie do %lld%%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj oluyor: %%%lld düzeyine dolduruluyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opladen: bijladen tot %lld%%"
           }
         }
       }
@@ -3126,6 +3948,24 @@
             "state" : "translated",
             "value" : "檢查更新"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprawdź uaktualnienia"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Güncellemeleri Denetle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoek naar updates"
+          }
         }
       }
     },
@@ -3195,6 +4035,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "每天檢查更新"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprawdzaj uaktualnienia codziennie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Güncellemeleri her gün denetle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoek dagelijks naar updates"
           }
         }
       }
@@ -3266,6 +4124,24 @@
             "state" : "translated",
             "value" : "正在檢查…"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprawdzanie…"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Denetleniyor…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controleren…"
+          }
         }
       }
     },
@@ -3335,6 +4211,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "按一下螢幕頂端的電池符號，即可查看電量並設定上限。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kliknij ikonę baterii aplikacji Kombucha u góry ekranu, aby zobaczyć poziom naładowania i ustawić limit."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj düzeyini görmek ve sınırı ayarlamak için ekranın üst kısmındaki pil simgesine tıklayın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik bovenin het scherm op het batterijsymbool van Kombucha om het laadniveau te zien en de limiet in te stellen."
           }
         }
       }
@@ -3406,6 +4300,24 @@
             "state" : "translated",
             "value" : "關閉"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamknij"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kapat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sluit"
+          }
         }
       }
     },
@@ -3475,6 +4387,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "狀況"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stan"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durum"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toestand"
           }
         }
       }
@@ -3546,6 +4476,24 @@
             "state" : "translated",
             "value" : "無法檢查更新。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie udało się sprawdzić uaktualnień."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Güncellemeler denetlenemedi."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoeken naar updates is mislukt."
+          }
         }
       }
     },
@@ -3615,6 +4563,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "目前上限：%1$lld–%2$lld%%"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bieżący limit: %1$lld–%2$lld%%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçerli sınır: %%%1$lld–%2$lld"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Huidige limiet: %1$lld–%2$lld%%"
           }
         }
       }
@@ -3686,6 +4652,24 @@
             "state" : "translated",
             "value" : "循環次數"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liczba cykli"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Döngü Sayısı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aantal cycli"
+          }
         }
       }
     },
@@ -3755,6 +4739,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "放電至 %lld%%"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rozładuj do %lld%%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%%%lld Düzeyine Deşarj Et"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ontlaad tot %lld%%"
           }
         }
       }
@@ -3826,6 +4828,24 @@
             "state" : "translated",
             "value" : "正在放電"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rozładowywanie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deşarj oluyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ontladen"
+          }
         }
       }
     },
@@ -3895,6 +4915,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在放電：使用電池供電直到 %lld%%"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rozładowywanie: praca na baterii do %lld%%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deşarj: %%%lld düzeyine kadar pille çalışıyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ontladen: op batterij tot %lld%%"
           }
         }
       }
@@ -3966,6 +5004,24 @@
             "state" : "translated",
             "value" : "說明文件"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dokumentacja"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belgeler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documentatie"
+          }
         }
       }
     },
@@ -4035,6 +5091,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "完成"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gotowe"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitti"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gereed"
           }
         }
       }
@@ -4106,6 +5180,24 @@
             "state" : "translated",
             "value" : "充滿電"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pełne naładowanie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tam Şarj"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volledig opladen"
+          }
         }
       }
     },
@@ -4175,6 +5267,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已充滿電"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "W pełni naładowana"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tam şarj oldu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volledig opgeladen"
           }
         }
       }
@@ -4246,6 +5356,24 @@
             "state" : "translated",
             "value" : "一般"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogólne"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genel"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Algemeen"
+          }
         }
       }
     },
@@ -4315,6 +5443,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "取得電池狀態"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pobierz stan baterii"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil Durumunu Al"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vraag batterijstatus op"
           }
         }
       }
@@ -4386,6 +5532,24 @@
             "state" : "translated",
             "value" : "輔助程式"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Program pomocniczy"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yardımcı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hulpprogramma"
+          }
         }
       }
     },
@@ -4455,6 +5619,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "歷史記錄"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Historia"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçmiş"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschiedenis"
           }
         }
       }
@@ -4526,6 +5708,24 @@
             "state" : "translated",
             "value" : "維持充電上限需要一個以 root 身分執行的小型輔助程式。只需安裝一次——macOS 會請你允許它，其他一切都不會改變。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utrzymanie limitu ładowania wymaga małego programu pomocniczego działającego jako root. Zainstaluj go raz — macOS poprosi o zgodę i nic więcej się nie zmieni."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj sınırını korumak için root olarak çalışan küçük bir yardımcı gerekir. Bir kez yükleyin; macOS izin vermenizi ister, başka hiçbir şey değişmez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voor een laadlimiet is een klein hulpprogramma nodig dat als root draait. Installeer het één keer – macOS vraagt je om toestemming, verder verandert er niets."
+          }
         }
       }
     },
@@ -4595,6 +5795,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在維持上限"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limit utrzymywany"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sınır korunuyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limiet wordt aangehouden"
           }
         }
       }
@@ -4666,6 +5884,24 @@
             "state" : "translated",
             "value" : "停留指標或拖移以查看詳細資訊。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Najedź lub przeciągnij, aby zobaczyć szczegóły."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayrıntılar için üzerine gelin veya sürükleyin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wijs aan of sleep voor details."
+          }
         }
       }
     },
@@ -4735,6 +5971,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "安裝輔助程式"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zainstaluj program pomocniczy"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yardımcıyı yükle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installeer hulpprogramma"
           }
         }
       }
@@ -4806,6 +6060,24 @@
             "state" : "translated",
             "value" : "安裝充電輔助程式"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zainstaluj program pomocniczy ładowania"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj yardımcısını yükleyin"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laadhulpprogramma installeren"
+          }
         }
       }
     },
@@ -4875,6 +6147,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "透過 Homebrew 安裝？請執行 brew upgrade --cask kombucha。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zainstalowano przez Homebrew? Uruchom brew upgrade --cask kombucha."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Homebrew ile mi yüklediniz? brew upgrade --cask kombucha komutunu çalıştırın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geïnstalleerd met Homebrew? Voer brew upgrade --cask kombucha uit."
           }
         }
       }
@@ -4946,6 +6236,24 @@
             "state" : "translated",
             "value" : "在這台 Mac 上保留 30 天，絕不會傳出。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przechowywana na tym Macu przez 30 dni i nigdy go nie opuszcza."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 gün boyunca bu Mac'te saklanır, hiçbir yere gönderilmez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wordt 30 dagen op deze Mac bewaard en verlaat deze nooit."
+          }
         }
       }
     },
@@ -5015,6 +6323,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha %@ 現已推出"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha %@ jest dostępna"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha %@ kullanılabilir"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha %@ is beschikbaar"
           }
         }
       }
@@ -5086,6 +6412,24 @@
             "state" : "translated",
             "value" : "Kombucha %@ 現已推出。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha %@ jest dostępna."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha %@ kullanılabilir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha %@ is beschikbaar."
+          }
         }
       }
     },
@@ -5155,6 +6499,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha 每天連線 GitHub 一次以查看是否有新版本，不會傳送任何其他內容。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha łączy się z GitHubem raz dziennie, aby sprawdzić, czy jest nowa wersja. Nic więcej nie jest wysyłane."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha yeni sürüm olup olmadığını görmek için günde bir kez GitHub'a bağlanır. Başka hiçbir şey gönderilmez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha vraagt één keer per dag bij GitHub naar een nieuwe versie. Verder wordt er niets verstuurd."
           }
         }
       }
@@ -5226,6 +6588,24 @@
             "state" : "translated",
             "value" : "Kombucha 未收到充電器的回應。請再次打開面板查看目前狀態。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha nie otrzymała odpowiedzi od kontrolera ładowania. Otwórz panel ponownie, aby sprawdzić bieżący stan."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha şarj denetiminden yanıt alamadı. Son durumu görmek için paneli yeniden açın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha kreeg geen antwoord van de laadregeling. Open het paneel opnieuw om de huidige status te zien."
+          }
         }
       }
     },
@@ -5295,6 +6675,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha 尚無輔助程式"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha nie ma jeszcze programu pomocniczego"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha'nın henüz yardımcısı yok"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha heeft nog geen hulpprogramma"
           }
         }
       }
@@ -5366,6 +6764,24 @@
             "state" : "translated",
             "value" : "Kombucha 尚未請求通知權限。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha nie prosiła jeszcze o zgodę na powiadomienia."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha henüz bildirim izni istemedi."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha heeft nog geen toestemming voor meldingen gevraagd."
+          }
         }
       }
     },
@@ -5435,6 +6851,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha 已回到你的 %1$lld–%2$lld%% 範圍。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha znów utrzymuje zakres %1$lld–%2$lld%%."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha yeniden %%%1$lld–%2$lld aralığınızı koruyor."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha houdt weer je bereik van %1$lld–%2$lld%% aan."
           }
         }
       }
@@ -5506,6 +6940,24 @@
             "state" : "translated",
             "value" : "Kombucha 已重新維持你的充電上限。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha znów utrzymuje limit ładowania."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha şarj sınırınızı yeniden koruyor."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha houdt je laadlimiet weer aan."
+          }
         }
       }
     },
@@ -5575,6 +7027,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha 仍在啟動中。請稍後再試。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha jeszcze się uruchamia. Spróbuj ponownie za chwilę."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha hâlâ başlatılıyor. Birazdan yeniden deneyin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha wordt nog gestart. Probeer het zo opnieuw."
           }
         }
       }
@@ -5646,6 +7116,24 @@
             "state" : "translated",
             "value" : "Kombucha 已是最新版本。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha jest aktualna."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha güncel."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha is up-to-date."
+          }
         }
       }
     },
@@ -5715,6 +7203,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha 位於選單列中"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha działa na pasku menu"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha menü çubuğunda bulunur"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha staat in de menubalk"
           }
         }
       }
@@ -5786,6 +7292,24 @@
             "state" : "translated",
             "value" : "Kombucha 僅在執行時保護電池。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha chroni baterię tylko wtedy, gdy jest uruchomiona."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha pili yalnızca çalışırken korur."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha beschermt de batterij alleen zolang de app actief is."
+          }
         }
       }
     },
@@ -5855,6 +7379,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha 會在 Mac 保持喚醒期間記錄。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha zapisuje dane, gdy Mac nie jest uśpiony."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha, Mac'iniz uyanıkken kayıt yapar."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha registreert zolang je Mac wakker is."
           }
         }
       }
@@ -5926,6 +7468,24 @@
             "state" : "translated",
             "value" : "Kombucha 重新啟動後將使用新語言。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha użyje nowego języka po ponownym uruchomieniu."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha yeni dili yeniden başlatıldıktan sonra kullanır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha gebruikt de nieuwe taal na een herstart."
+          }
         }
       }
     },
@@ -5995,6 +7555,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha 不會更改這台 Mac 的充電方式。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha nie zmieni sposobu ładowania tego Maca."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha bu Mac'te şarj işlemini değiştirmeyecek."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha verandert het opladen op deze Mac niet."
           }
         }
       }
@@ -6066,6 +7644,24 @@
             "state" : "translated",
             "value" : "Kombucha，%@"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha, %@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha, %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha, %@"
+          }
         }
       }
     },
@@ -6135,6 +7731,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha，%1$lld%%，%2$@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha, %1$lld%%, %2$@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha, %%%1$lld, %2$@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha, %1$lld%%, %2$@"
           }
         }
       }
@@ -6206,6 +7820,24 @@
             "state" : "translated",
             "value" : "語言"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Język"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dil"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taal"
+          }
         }
       }
     },
@@ -6275,6 +7907,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "登入時啟動"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwieraj podczas logowania"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Girişte Aç"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open bij inloggen"
           }
         }
       }
@@ -6346,6 +7996,24 @@
             "state" : "translated",
             "value" : "電量"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poziom"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Düzey"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niveau"
+          }
         }
       }
     },
@@ -6415,6 +8083,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "授權：MIT 授權條款"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Licencja: MIT"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisans: MIT Lisansı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Licentie: MIT-licentie"
           }
         }
       }
@@ -6486,6 +8172,24 @@
             "state" : "translated",
             "value" : "最大容量"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maksymalna pojemność"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maksimum Kapasite"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximale capaciteit"
+          }
         }
       }
     },
@@ -6555,6 +8259,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最大容量現為 %1$lld%%，先前為 %2$lld%%。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maksymalna pojemność wynosi teraz %1$lld%% (wcześniej %2$lld%%)."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maksimum kapasite artık %%%1$lld (önceki: %%%2$lld)."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximale capaciteit is nu %1$lld%% (eerder %2$lld%%)."
           }
         }
       }
@@ -6626,6 +8348,24 @@
             "state" : "translated",
             "value" : "正在測量…"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pomiar…"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ölçülüyor…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meten…"
+          }
         }
       }
     },
@@ -6695,6 +8435,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "模式"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tryb"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mod"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modus"
           }
         }
       }
@@ -6766,6 +8524,24 @@
             "state" : "translated",
             "value" : "無資料"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak danych"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veri yok"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen gegevens"
+          }
         }
       }
     },
@@ -6835,6 +8611,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "尚無歷史記錄。Kombucha 會在執行時記錄電池資料。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak historii. Kombucha zapisuje dane baterii, gdy działa."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Henüz geçmiş yok. Kombucha çalışırken pili kaydeder."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog geen geschiedenis. Kombucha registreert de batterij zolang de app actief is."
           }
         }
       }
@@ -6906,6 +8700,24 @@
             "state" : "translated",
             "value" : "正常"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normalny"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normal"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normaal"
+          }
         }
       }
     },
@@ -6975,6 +8787,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "記錄天數尚不足。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapisano jeszcze za mało dni."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Henüz yeterli gün kaydedilmedi."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog niet genoeg dagen geregistreerd."
           }
         }
       }
@@ -7046,6 +8876,24 @@
             "state" : "translated",
             "value" : "目前沒有任何程式維持充電上限，因此這台 Mac 會像安裝 Kombucha 之前一樣充電。重新安裝輔助程式即可恢復上限。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nic nie utrzymuje limitu ładowania, więc ten Mac ładuje się tak jak przed instalacją Kombucha. Ponowna instalacja programu pomocniczego przywróci limit."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj sınırını koruyan bir şey yok, bu nedenle bu Mac Kombucha'dan önceki gibi şarj oluyor. Yardımcıyı yeniden yüklemek sınırı geri getirir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niets houdt de laadlimiet aan, dus deze Mac laadt op zoals vóór Kombucha. Installeer het hulpprogramma opnieuw om de limiet te herstellen."
+          }
         }
       }
     },
@@ -7115,6 +8963,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "沒有明顯耗電的 App。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nic nie zużywa znaczącej ilości energii."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belirgin enerji kullanan bir şey yok."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niets gebruikt merkbaar stroom."
           }
         }
       }
@@ -7306,6 +9172,72 @@
               }
             }
           }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Nic nie zapisano w ciągu ostatniego %lld dnia"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Nic nie zapisano w ciągu ostatnich %lld dni"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Nic nie zapisano w ciągu ostatnich %lld dni"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Nic nie zapisano w ciągu ostatnich %lld dnia"
+                }
+              }
+            }
+          }
+        },
+        "tr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Son %lld günde hiçbir şey kaydedilmedi"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Son %lld günde hiçbir şey kaydedilmedi"
+                }
+              }
+            }
+          }
+        },
+        "nl" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Niets geregistreerd in de afgelopen %lld dag"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Niets geregistreerd in de afgelopen %lld dagen"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -7375,6 +9307,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "通知"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Powiadomienia"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildirimler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meldingen"
           }
         }
       }
@@ -7446,6 +9396,24 @@
             "state" : "translated",
             "value" : "Kombucha 的通知已在「系統設定」中關閉。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Powiadomienia dla aplikacji Kombucha są wyłączone w Ustawieniach systemowych."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha bildirimleri Sistem Ayarları'nda kapalı."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meldingen voor Kombucha zijn uitgeschakeld in Systeeminstellingen."
+          }
         }
       }
     },
@@ -7515,6 +9483,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用電池"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na baterii"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pille çalışıyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Op batterij"
           }
         }
       }
@@ -7586,6 +9572,24 @@
             "state" : "translated",
             "value" : "使用電池：接上電源後恢復保護"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Na baterii: ochrona wróci po podłączeniu zasilacza"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pille çalışıyor: adaptör takılınca koruma yeniden başlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Op batterij: bescherming hervat op netstroom"
+          }
         }
       }
     },
@@ -7655,6 +9659,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "單次充滿電。電量達到 100%% 或你拔除電源時，Kombucha 會回到你的 %1$lld–%2$lld%% 範圍。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jednorazowe pełne naładowanie. Kombucha wróci do zakresu %1$lld–%2$lld%% przy 100%% lub zaraz po odłączeniu zasilacza."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tek seferlik tam şarj. Kombucha %%100 düzeyinde veya adaptörü çıkardığınız anda %%%1$lld–%2$lld aralığınıza döner."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eenmalig volledig opladen. Bij 100%% of zodra je de adapter loskoppelt, keert Kombucha terug naar je bereik van %1$lld–%2$lld%%."
           }
         }
       }
@@ -7726,6 +9748,24 @@
             "state" : "translated",
             "value" : "打開登入項目"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz rzeczy logowania"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giriş Öğelerini Aç"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Inlogonderdelen"
+          }
         }
       }
     },
@@ -7795,6 +9835,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打開通知設定"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz ustawienia powiadomień"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildirim Ayarlarını Aç"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open instellingen voor berichtgeving"
           }
         }
       }
@@ -7866,6 +9924,24 @@
             "state" : "translated",
             "value" : "打開發行頁面以下載。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz stronę wydania, aby pobrać nową wersję."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İndirmek için sürüm sayfasını açın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open de releasepagina om het te downloaden."
+          }
         }
       }
     },
@@ -7935,6 +10011,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "峰值 %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maks. %@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En yüksek %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piek %@"
           }
         }
       }
@@ -8006,6 +10100,24 @@
             "state" : "translated",
             "value" : "接上電源轉接器以充電至 100%。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podłącz zasilacz, aby naładować do 100%."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%100'e şarj etmek için adaptörü takın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sluit de adapter aan om tot 100% op te laden."
+          }
         }
       }
     },
@@ -8075,6 +10187,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "功率"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moc"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Güç"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vermogen"
           }
         }
       }
@@ -8146,6 +10276,24 @@
             "state" : "translated",
             "value" : "已保護"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chroniona"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Korunuyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschermd"
+          }
         }
       }
     },
@@ -8215,6 +10363,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已保護：電池靜置 %1$lld%% – %2$lld%%"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chroniona: odpoczynek baterii %1$lld%% – %2$lld%%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Korunuyor: Pil %%%1$lld – %%%2$lld arasında dinleniyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschermd: batterijrust %1$lld%% – %2$lld%%"
           }
         }
       }
@@ -8286,6 +10452,24 @@
             "state" : "translated",
             "value" : "保護已關閉"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ochrona wyłączona"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koruma kapalı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bescherming uit"
+          }
         }
       }
     },
@@ -8355,6 +10539,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "保護已關閉：充電至 100%"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ochrona wyłączona: ładowanie do 100%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koruma kapalı: %100'e şarj ediliyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bescherming uit: opladen tot 100%"
           }
         }
       }
@@ -8426,6 +10628,24 @@
             "state" : "translated",
             "value" : "結束 Kombucha"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zakończ Kombucha"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha'dan Çık"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop Kombucha"
+          }
         }
       }
     },
@@ -8495,6 +10715,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha 不會猜測這類似哪種狀態，也不會聲稱你的電池受到保護。「登入項目與延伸功能」中顯示了 macOS 的記錄。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamiast zgadywać, któremu stanowi to odpowiada, Kombucha nie będzie twierdzić, że bateria jest chroniona. W sekcji „Rzeczy otwierane podczas logowania i rozszerzenia” widać, co zapisał macOS."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha, bunun hangi duruma benzediğini tahmin etmek yerine pilinizin korunduğunu iddia etmez. macOS'te neyin kayıtlı olduğunu Giriş Öğeleri ve Uzantılar bölümünde görebilirsiniz."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha gaat niet raden welke toestand dit is en beweert dus niet dat je batterij beschermd is. Onder “Inlogonderdelen en extensies” zie je wat macOS heeft geregistreerd."
           }
         }
       }
@@ -8566,6 +10804,24 @@
             "state" : "translated",
             "value" : "正在讀取…"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odczyt…"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Okunuyor…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uitlezen…"
+          }
         }
       }
     },
@@ -8635,6 +10891,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重新安裝輔助程式"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zainstaluj ponownie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yardımcıyı yeniden yükle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installeer hulpprogramma opnieuw"
           }
         }
       }
@@ -8706,6 +10980,24 @@
             "state" : "translated",
             "value" : "移除輔助程式"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń program pomocniczy"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yardımcıyı kaldır"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder hulpprogramma"
+          }
         }
       }
     },
@@ -8775,6 +11067,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "移除輔助程式會將充電器交還給 macOS。在重新安裝之前，充電上限將停止生效。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usunięcie programu pomocniczego oddaje sterowanie ładowaniem systemowi macOS. Limit ładowania nie będzie działać do ponownej instalacji."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yardımcıyı kaldırmak şarj denetimini macOS'e geri verir. Yardımcı yeniden yüklenene kadar şarj sınırı uygulanmaz."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als je het hulpprogramma verwijdert, gaat de laadregeling terug naar macOS. De laadlimiet geldt pas weer na een nieuwe installatie."
           }
         }
       }
@@ -8846,6 +11156,24 @@
             "state" : "translated",
             "value" : "回報問題"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zgłoś problem"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sorun Bildir"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meld een probleem"
+          }
         }
       }
     },
@@ -8915,6 +11243,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重新啟動 Kombucha"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uruchom ponownie Kombucha"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha'yı Yeniden Başlat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herstart Kombucha"
           }
         }
       }
@@ -8986,6 +11332,24 @@
             "state" : "translated",
             "value" : "恢復充電於"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wznów ładowanie przy"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarjı sürdürme düzeyi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opladen hervatten bij"
+          }
         }
       }
     },
@@ -9055,6 +11419,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在使用電池供電。重新接上電源轉接器後將恢復保護。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac działa na baterii. Ochrona zostanie wznowiona po ponownym podłączeniu zasilacza."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pille çalışıyor. Adaptörü yeniden taktığınızda koruma yeniden başlar."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je Mac werkt op de batterij. De bescherming wordt hervat zodra je de adapter weer aansluit."
           }
         }
       }
@@ -9126,6 +11508,24 @@
             "state" : "translated",
             "value" : "正在執行——正在維持充電上限"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Działa — limit ładowania jest utrzymywany"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çalışıyor — şarj sınırı korunuyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actief – de laadlimiet wordt aangehouden"
+          }
         }
       }
     },
@@ -9195,6 +11595,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "建議維修"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zalecany serwis"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Servis önerilir"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onderhoud aanbevolen"
           }
         }
       }
@@ -9266,6 +11684,24 @@
             "state" : "translated",
             "value" : "設定電池保護"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ustaw ochronę baterii"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil Korumasını Ayarla"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stel batterijbescherming in"
+          }
         }
       }
     },
@@ -9335,6 +11771,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "設定充電上限"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ustaw limit ładowania"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarj Sınırını Ayarla"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stel laadlimiet in"
           }
         }
       }
@@ -9406,6 +11860,24 @@
             "state" : "translated",
             "value" : "設定…"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ustawienia…"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayarlar…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instellingen…"
+          }
         }
       }
     },
@@ -9475,6 +11947,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "顯示歡迎視窗"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokaż okno powitalne"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoş Geldiniz Penceresini Göster"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toon welkomstvenster"
           }
         }
       }
@@ -9546,6 +12036,24 @@
             "state" : "translated",
             "value" : "在選單列中顯示百分比"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokazuj procent na pasku menu"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menü çubuğunda yüzdeyi göster"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toon percentage in menubalk"
+          }
         }
       }
     },
@@ -9615,6 +12123,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "原始碼"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kod źródłowy"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaynak Kodu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Broncode"
           }
         }
       }
@@ -9686,6 +12212,24 @@
             "state" : "translated",
             "value" : "開始充滿電"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rozpocznij pełne naładowanie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tam Şarjı Başlat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start volledig opladen"
+          }
         }
       }
     },
@@ -9755,6 +12299,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重新啟動輔助程式"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uruchom ponownie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yardımcıyı yeniden başlat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start hulpprogramma opnieuw"
           }
         }
       }
@@ -9826,6 +12388,24 @@
             "state" : "translated",
             "value" : "停止放電"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatrzymaj rozładowywanie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deşarjı Durdur"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop ontladen"
+          }
         }
       }
     },
@@ -9895,6 +12475,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "停止充滿電"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatrzymaj pełne naładowanie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tam Şarjı Durdur"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop volledig opladen"
           }
         }
       }
@@ -9966,6 +12564,24 @@
             "state" : "translated",
             "value" : "停止充電於"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatrzymaj ładowanie przy"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şarjı durdurma düzeyi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opladen stoppen bij"
+          }
         }
       }
     },
@@ -10035,6 +12651,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "停止充滿電"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatrzymaj pełne naładowanie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tam şarjı durdur"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop volledig opladen"
           }
         }
       }
@@ -10106,6 +12740,24 @@
             "state" : "translated",
             "value" : "系統"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistem"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systeem"
+          }
         }
       }
     },
@@ -10175,6 +12827,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "系統預設"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Domyślny systemowy"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistem varsayılanı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systeemstandaard"
           }
         }
       }
@@ -10246,6 +12916,24 @@
             "state" : "translated",
             "value" : "溫度"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temperatura"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sıcaklık"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temperatuur"
+          }
         }
       }
     },
@@ -10315,6 +13003,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "該操作未能傳達至充電器，因此未做任何更改。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Polecenie nie dotarło do kontrolera ładowania, więc nic nie zmieniono."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu istek şarj denetimine ulaşmadı, bu yüzden hiçbir şey değişmedi."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dit heeft de laadregeling niet bereikt, dus er is niets gewijzigd."
           }
         }
       }
@@ -10386,6 +13092,24 @@
             "state" : "translated",
             "value" : "SMC 存在但沒有回應，因此無法安全地維持充電狀態。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMC jest dostępny, ale nie odpowiada, więc nie można bezpiecznie utrzymać limitu ładowania."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMC mevcut ancak yanıt vermiyor, bu nedenle şarj sınırı güvenle korunamıyor."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De SMC is aanwezig maar antwoordt niet, dus de laadlimiet kan niet veilig worden aangehouden."
+          }
         }
       }
     },
@@ -10455,6 +13179,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電源轉接器功率不足，其餘部分由電池補足。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zasilacz nie nadąża, więc bateria pokrywa resztę."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adaptör yetmiyor, kalanını pil karşılıyor."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De adapter levert te weinig, dus de batterij vult de rest aan."
           }
         }
       }
@@ -10526,6 +13268,24 @@
             "state" : "translated",
             "value" : "電源轉接器保持連接，但會關閉，直到電池降至 %lld%%。屆時、Mac 進入睡眠前或你結束 Kombucha 時，Kombucha 會重新開啟它。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zasilacz pozostaje podłączony, ale jest wyłączony, dopóki bateria nie osiągnie %lld%%. Kombucha włączy go wtedy z powrotem, a także przed uśpieniem Maca lub po zakończeniu aplikacji."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adaptör bağlı kalır, ancak pil %%%lld düzeyine inene kadar kapalı tutulur. Kombucha onu o zaman, Mac uyku moduna geçmeden önce veya Kombucha'dan çıktığınızda yeniden açar."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De adapter blijft aangesloten, maar wordt uitgeschakeld tot de batterij %lld%% bereikt. Kombucha schakelt hem dan weer in, en ook voordat je Mac in de sluimerstand gaat of als je Kombucha stopt."
+          }
         }
       }
     },
@@ -10595,6 +13355,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電池已連續 5 分鐘維持在 %@ 或以上。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bateria utrzymuje się na poziomie %@ lub wyżej od 5 minut."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil sıcaklığı 5 dakikadır %@ veya üzerinde."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De batterij is 5 minuten lang op %@ of hoger gebleven."
           }
         }
       }
@@ -10666,6 +13444,24 @@
             "state" : "translated",
             "value" : "電池溫度達到 %1$lld °C 或以上，因此 Kombucha 暫停充電。降至 %2$lld °C 或以下時繼續。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bateria ma %1$lld °C lub więcej, więc Kombucha wstrzymuje ładowanie. Wznowi je przy %2$lld °C lub mniej."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil sıcaklığı %1$lld °C veya üzerinde, bu yüzden Kombucha şarjı duraklatıyor. Şarj %2$lld °C veya altında devam eder."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De batterij is %1$lld °C of warmer, dus Kombucha pauzeert het opladen. Bij %2$lld °C of minder gaat het verder."
+          }
         }
       }
     },
@@ -10735,6 +13531,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電池仍在充電，已超過你的 %lld%% 上限。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bateria wciąż ładuje się powyżej limitu %lld%%."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil, %%%lld sınırınızın üzerinde şarj olmaya devam ediyor."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De batterij laadt nog steeds op boven je limiet van %lld%%."
           }
         }
       }
@@ -10806,6 +13620,24 @@
             "state" : "translated",
             "value" : "輔助程式已安裝，但在你於「登入項目與延伸功能」中允許之前，macOS 不會啟動它。Kombucha 無法代你授權。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Program pomocniczy jest zainstalowany, ale macOS nie uruchomi go, dopóki nie zezwolisz na to w sekcji „Rzeczy otwierane podczas logowania i rozszerzenia”. Kombucha nie może tego zrobić samodzielnie."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yardımcı yüklü, ancak siz Giriş Öğeleri ve Uzantılar bölümünde izin verene kadar macOS onu başlatmaz. Kombucha bu izni sizin yerinize veremez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het hulpprogramma is geïnstalleerd, maar macOS start het pas als je het toestaat onder “Inlogonderdelen en extensies”. Kombucha kan dat niet voor je doen."
+          }
         }
       }
     },
@@ -10875,6 +13707,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "輔助程式停止回應"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Program pomocniczy przestał odpowiadać"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yardımcı yanıt vermiyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het hulpprogramma reageert niet meer"
           }
         }
       }
@@ -10946,6 +13796,24 @@
             "state" : "translated",
             "value" : "輔助程式已被移除"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Program pomocniczy został usunięty"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yardımcı kaldırıldı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het hulpprogramma is verwijderd"
+          }
         }
       }
     },
@@ -11015,6 +13883,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "這台 Mac 沒有需要保護的電池。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ten Mac nie ma baterii, którą można chronić."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu Mac'te korunacak pil yok."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze Mac heeft geen batterij om te beschermen."
           }
         }
       }
@@ -11086,6 +13972,24 @@
             "state" : "translated",
             "value" : "不支援這台 Mac"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ten Mac nie jest obsługiwany"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu Mac desteklenmiyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze Mac wordt niet ondersteund"
+          }
         }
       }
     },
@@ -11155,6 +14059,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "這台 Mac 未提供電池讀數。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ten Mac nie podał odczytu baterii."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu Mac pil verisi sağlamadı."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze Mac geeft geen batterijwaarde door."
           }
         }
       }
@@ -11226,6 +14148,24 @@
             "state" : "translated",
             "value" : "這台 Mac 未提供 SMC 服務——虛擬機器沒有需要保護的電池。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ten Mac nie udostępnia usługi SMC — maszyna wirtualna nie ma baterii, którą można chronić."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu Mac SMC hizmeti sunmuyor — sanal makinede korunacak pil yoktur."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze Mac biedt geen SMC-dienst – een virtuele machine heeft geen batterij om te beschermen."
+          }
         }
       }
     },
@@ -11295,6 +14235,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "這台 Mac 或此 macOS 版本沒有充電抑制鍵，因此無法將充電維持在臨界值。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ten Mac lub ta wersja macOS nie ma klucza blokady ładowania, więc nie można zatrzymać ładowania na progu."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu Mac'te veya bu macOS sürümünde şarjı engelleme anahtarı yok, bu yüzden şarj bir eşikte tutulamaz."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze Mac of deze macOS-versie heeft geen sleutel om opladen te blokkeren, dus opladen kan niet bij een drempelwaarde worden gestopt."
           }
         }
       }
@@ -11366,6 +14324,24 @@
             "state" : "translated",
             "value" : "時間範圍"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zakres czasu"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zaman aralığı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Periode"
+          }
         }
       }
     },
@@ -11435,6 +14411,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在將電池補充至 %lld%%，之後將再次直接由電源轉接器供電。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doładowywanie baterii do %lld%%, potem Mac znów będzie działać bezpośrednio z zasilacza."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil yeniden %%%lld düzeyine dolduruluyor, ardından Mac yine doğrudan adaptörden çalışacak."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De batterij wordt weer bijgeladen tot %lld%%, daarna werkt de Mac weer rechtstreeks op de adapter."
           }
         }
       }
@@ -11506,6 +14500,24 @@
             "state" : "translated",
             "value" : "兩個 App 寫入同一個充電上限時沒有仲裁者——最後寫入的一方生效，而且雙方都無法告訴你是哪一個。在 %@ 執行期間，Kombucha 已放開充電器，不會碰觸它。結束該 App 後，控制項就會恢復，無需重新啟動。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dwie aplikacje zapisujące ten sam limit ładowania nie mają arbitra — wygrywa ta, która zapisała ostatnia, i żadna nie powie, która to była. Kombucha oddała sterowanie ładowaniem i nie będzie go dotykać, dopóki działa %@. Zakończ tę aplikację, a elementy sterujące wrócą bez ponownego uruchamiania."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aynı şarj sınırını yazan iki uygulama arasında hakem yoktur: son yazan kazanır ve hiçbiri hangisinin yazdığını söyleyemez. Kombucha şarj denetimini bıraktı ve %@ çalıştığı sürece ona dokunmayacak. Uygulamadan çıkın; denetimler yeniden başlatma gerekmeden geri gelir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Twee apps die dezelfde laadlimiet schrijven, hebben geen scheidsrechter – wie het laatst schrijft, wint, en geen van beide kan je vertellen welke. Kombucha heeft de laadregeling losgelaten en raakt die niet aan zolang %@ actief is. Stop die app en de bediening komt terug, zonder herstart."
+          }
         }
       }
     },
@@ -11575,6 +14587,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更新"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uaktualnienia"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Güncellemeler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Updates"
           }
         }
       }
@@ -11646,6 +14676,24 @@
             "state" : "translated",
             "value" : "耗電最多"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Największe zużycie energii"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En çok enerji kullananlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grootste energieverbruik"
+          }
         }
       }
     },
@@ -11715,6 +14763,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "版本 %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wersja %@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sürüm %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versie %@"
           }
         }
       }
@@ -11786,6 +14852,24 @@
             "state" : "translated",
             "value" : "查看版本"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokaż wydanie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sürümü Görüntüle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bekijk release"
+          }
         }
       }
     },
@@ -11855,6 +14939,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電壓"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Napięcie"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voltaj"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spanning"
           }
         }
       }
@@ -11926,6 +15028,24 @@
             "state" : "translated",
             "value" : "歡迎使用 Kombucha"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Witamy w aplikacji Kombucha"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha'ya Hoş Geldiniz"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welkom bij Kombucha"
+          }
         }
       }
     },
@@ -11995,6 +15115,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "充滿電完成時"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Po zakończeniu pełnego naładowania"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tam şarj bittiğinde"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als volledig opladen klaar is"
           }
         }
       }
@@ -12066,6 +15204,24 @@
             "state" : "translated",
             "value" : "保護停止或恢復時"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy ochrona zostanie zatrzymana lub wznowiona"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koruma durduğunda veya yeniden başladığında"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als de bescherming stopt of hervat"
+          }
         }
       }
     },
@@ -12135,6 +15291,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "電池需要注意時"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy bateria wymaga uwagi"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil dikkat gerektirdiğinde"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als de batterij aandacht nodig heeft"
           }
         }
       }
@@ -12206,6 +15380,24 @@
             "state" : "translated",
             "value" : "你的 Mac 正直接由電源轉接器供電——充電器沒有問題。電池將保持靜置，直到降至 %lld%%。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac działa bezpośrednio z zasilacza — z ładowaniem wszystko w porządku. Bateria odpoczywa, dopóki nie osiągnie %lld%%."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac'iniz doğrudan adaptörden çalışıyor — şarjda bir sorun yok. Pil %%%lld düzeyine ulaşana kadar dinlenir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je Mac werkt rechtstreeks op de adapter – er is niets mis met de laadregeling. De batterij rust tot %lld%% is bereikt."
+          }
         }
       }
     },
@@ -12275,6 +15467,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "macOS 回傳了此版本無法辨識的內容"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS zwrócił odpowiedź, której ta kompilacja nie zna"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS bu sürümün tanımadığı bir yanıt verdi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS gaf een antwoord dat deze versie niet kent"
           }
         }
       }
@@ -12346,6 +15556,24 @@
             "state" : "translated",
             "value" : "macOS 未安裝輔助程式，因此沒有任何程式在維持充電上限。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS nie zainstalował programu pomocniczego, więc nic nie utrzymuje limitu ładowania."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS yardımcıyı yüklemedi, bu yüzden şarj sınırını koruyan bir şey yok."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS heeft het hulpprogramma niet geïnstalleerd, dus niets houdt de laadlimiet aan."
+          }
         }
       }
     },
@@ -12415,6 +15643,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "macOS 未移除輔助程式，因此它仍處於安裝和執行狀態。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS nie usunął programu pomocniczego, więc nadal jest zainstalowany i działa."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS yardımcıyı kaldırmadı; yardımcı hâlâ yüklü ve çalışıyor."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS heeft het hulpprogramma niet verwijderd, dus het is nog geïnstalleerd en actief."
           }
         }
       }
@@ -12486,6 +15732,24 @@
             "state" : "translated",
             "value" : "macOS 正在等待你的核准"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS czeka na zgodę"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS onayınızı bekliyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS wacht op je toestemming"
+          }
         }
       }
     },
@@ -12555,6 +15819,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "macOS 顯示輔助程式已安裝並獲允許，但沒有任何回應——因此充電上限未在維持。Kombucha 已嘗試重新啟動它；此操作會再試一次。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Według macOS program pomocniczy jest zainstalowany i dozwolony, ale nic nie odpowiada — więc limit ładowania nie jest utrzymywany. Kombucha już próbowała go ponownie uruchomić; to jeszcze jedna próba."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS'e göre yardımcı yüklü ve izinli, ancak hiçbir şey yanıt vermiyor; yani şarj sınırı korunmuyor. Kombucha onu yeniden başlatmayı zaten denedi; bu düğme bir kez daha dener."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volgens macOS is het hulpprogramma geïnstalleerd en toegestaan, maar niets reageert – de laadlimiet wordt dus niet aangehouden. Kombucha heeft al geprobeerd het opnieuw te starten; dit probeert het nog één keer."
           }
         }
       }
@@ -12626,6 +15908,24 @@
             "state" : "translated",
             "value" : "在「登入項目與延伸功能」中有與 Kombucha 相關的項目被關閉時，macOS 不會確認將其作為登入項目。只有你本人可以在那裡重新打開它。"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS nie potwierdzi Kombucha jako rzeczy otwieranej podczas logowania, dopóki coś z nią związanego jest wyłączone w sekcji „Rzeczy otwierane podczas logowania i rozszerzenia”. Ponownie włączyć to można tylko ręcznie, właśnie tam."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giriş Öğeleri ve Uzantılar bölümünde Kombucha'ya ait bir şey kapalıyken macOS, Kombucha'yı giriş öğesi olarak onaylamaz. Bunu orada yalnızca siz yeniden açabilirsiniz."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS bevestigt Kombucha niet als inlogonderdeel zolang er onder “Inlogonderdelen en extensies” iets voor is uitgeschakeld. Alleen jij kunt het daar weer inschakelen."
+          }
         }
       }
     },
@@ -12692,6 +15992,24 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "—"
@@ -12766,6 +16084,24 @@
             "state" : "translated",
             "value" : "完全充電容量"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pojemność pełnego naładowania"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tam Şarj Kapasitesi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volledige laadcapaciteit"
+          }
         }
       }
     },
@@ -12836,6 +16172,24 @@
             "state" : "translated",
             "value" : "設計容量"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pojemność fabryczna"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tasarım Kapasitesi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ontwerpcapaciteit"
+          }
         }
       }
     },
@@ -12902,6 +16256,24 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ mAh"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ mAh"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ mAh"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ mAh"
@@ -12976,6 +16348,24 @@
             "state" : "translated",
             "value" : "%1$@ mAh · %2$@ Wh"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ mAh · %2$@ Wh"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ mAh · %2$@ Wh"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ mAh · %2$@ Wh"
+          }
         }
       }
     },
@@ -13045,6 +16435,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "網站"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Witryna"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Web Sitesi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Website"
           }
         }
       }
@@ -13116,6 +16524,24 @@
             "state" : "translated",
             "value" : "製造年月"
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data produkcji"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Üretim tarihi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geproduceerd"
+          }
         }
       }
     },
@@ -13182,6 +16608,24 @@
           }
         },
         "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$@"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@ · %2$@"

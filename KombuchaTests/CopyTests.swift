@@ -6,9 +6,9 @@ import Testing
 private let range = Thresholds.standard
 
 private func snapshot(level: Double = 78, onAC: Bool = true, charging: Bool = false, protection: Bool = true,
-                      fullCharge: Bool = false) -> ChargeSnapshot {
+                      fullCharge: Bool = false, timeToEmpty: TimeToEmpty? = nil) -> ChargeSnapshot {
     ChargeSnapshot(level: level, onAC: onAC, charging: charging, thresholds: range, protection: protection,
-                   fullChargeActive: fullCharge, writePath: .ready)
+                   fullChargeActive: fullCharge, writePath: .ready, timeToEmpty: timeToEmpty)
 }
 
 @Test(arguments: [
@@ -90,6 +90,19 @@ func everyFailureHasItsSentence(failure: ActionFailure, sentence: String) {
     #expect(gate.level == "78%")
     #expect(gate.title == "The helper was removed")
     #expect(Copy.header(for: .externalBatteryManager(.battOpt, level: 78)).title == "BattOpt is running")
+}
+
+@Test func theTimeLeftIsHoursAndMinutesOrCalculating() {
+    let english = Locale(identifier: "en_US")
+    #expect(Copy.timeLeft(.minutes(877), locale: english) == "14 hr, 37 min left")
+    #expect(Copy.timeLeft(.minutes(37), locale: english) == "37 min left")
+    #expect(Copy.timeLeft(.calculating) == "Calculating time left…")
+}
+
+@Test func theHeaderShowsTheTimeLeftOnlyWhenTheSnapshotHasOne() {
+    #expect(Copy.header(for: .controls(snapshot())).remaining == nil)
+    let onBattery = Copy.header(for: .controls(snapshot(onAC: false, timeToEmpty: .calculating)))
+    #expect(onBattery.remaining == "Calculating time left…")
 }
 
 @Test func slidersReadAsPercent() {

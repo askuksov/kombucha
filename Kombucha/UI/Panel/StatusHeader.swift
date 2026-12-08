@@ -9,9 +9,17 @@ struct StatusHeader: View {
         VStack(alignment: .leading, spacing: 6) {
             VStack(alignment: .leading, spacing: 2) {
                 if let level = header.level {
-                    Text(level)
-                        .font(.title2.weight(.semibold))
-                        .monospacedDigit()
+                    HStack(alignment: .firstTextBaseline, spacing: 8) {
+                        Text(level)
+                            .font(.title2.weight(.semibold))
+                            .monospacedDigit()
+                        if let remaining = header.remaining {
+                            Text(remaining)
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                                .monospacedDigit()
+                        }
+                    }
                 }
                 if let title = header.title {
                     Label {

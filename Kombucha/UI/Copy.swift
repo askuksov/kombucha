@@ -7,6 +7,8 @@ struct PanelHeader: Equatable {
     let title: String?
     let detail: String?
     let note: String?
+    /// The time left on battery, beside the level (FR-PNL-7).
+    var remaining: String? = nil
 }
 
 /// Every sentence the user reads. Views take their text from here and never build it.
@@ -26,7 +28,8 @@ enum Copy {
                         detail: externalManagerReason(manager), note: nil)
         case .controls(let snapshot):
             PanelHeader(level: percent(snapshot.displayLevel), title: statusLine(snapshot.mode, snapshot.thresholds),
-                        detail: explanation(snapshot.mode, snapshot.thresholds), note: nil)
+                        detail: explanation(snapshot.mode, snapshot.thresholds), note: nil,
+                        remaining: snapshot.timeToEmpty.map { timeLeft($0) })
         }
     }
 
@@ -165,6 +168,18 @@ enum Copy {
     static var footerQuit: String { String(localized: "Quit Kombucha") }
 
     static func percent(_ value: Int) -> String { String(localized: "\(value)%") }
+
+    /// Hours and minutes come from Foundation in the app's language, so only the sentence needs the catalog.
+    static func timeLeft(_ time: TimeToEmpty, locale: Locale = .current) -> String {
+        switch time {
+        case .calculating:
+            return String(localized: "Calculating time left…")
+        case .minutes(let minutes):
+            let duration = Duration.seconds(minutes * 60)
+                .formatted(.units(allowed: [.hours, .minutes], width: .abbreviated).locale(locale))
+            return String(localized: "\(duration) left")
+        }
+    }
     static func sliderAccessibilityValue(_ value: Int) -> String { String(localized: "\(value) percent") }
 
     // MARK: Settings — Helper

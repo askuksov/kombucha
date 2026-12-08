@@ -12,6 +12,7 @@ final class PowerSourceMonitor: PowerSource, EventSource, @unchecked Sendable {
         static let powerSourceState = "Power Source State"
         static let acPower = "AC Power"
         static let isCharging = "Is Charging"
+        static let timeToEmpty = "Time to Empty"
     }
 
     let name = "power source"
@@ -72,16 +73,20 @@ final class PowerSourceMonitor: PowerSource, EventSource, @unchecked Sendable {
         }
     }
 
-    /// Nil unless both capacities are there and the maximum is positive.
+    /// Nil unless both capacities are there and the maximum is positive. The time to empty is macOS's estimate in
+    /// minutes, which the dictionary already carries: reading it adds no polling (G-6).
     static func reading(from description: [String: Any]) -> PowerReading? {
         guard let current = description[Key.currentCapacity] as? Int,
               let maximum = description[Key.maxCapacity] as? Int,
               maximum > 0 else { return nil }
         let level = Double(current) / Double(maximum) * 100
         guard level.isFinite else { return nil }
+        let onAC = description[Key.powerSourceState] as? String == Key.acPower
         return PowerReading(level: min(max(level, 0), 100),
-                            onAC: description[Key.powerSourceState] as? String == Key.acPower,
-                            charging: description[Key.isCharging] as? Bool ?? false)
+                            onAC: onAC,
+                            charging: description[Key.isCharging] as? Bool ?? false,
+                            timeToEmpty: TimeToEmpty.derive(onBattery: !onAC,
+                                                            minutes: description[Key.timeToEmpty] as? Int))
     }
 
     static func internalBattery(in descriptions: [[String: Any]]) -> [String: Any]? {

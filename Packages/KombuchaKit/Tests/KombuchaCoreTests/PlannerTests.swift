@@ -200,3 +200,19 @@ private func holding(at threshold: Int, fullCharge: Bool = false) -> MachineStat
     #expect(!plan.snapshot.onAC)
     #expect(plan.command == nil)
 }
+
+@Test func onBatteryTheSnapshotCarriesTheTimeToEmpty() {
+    let reading = PowerReading(level: 85, onAC: false, charging: false, timeToEmpty: .minutes(877))
+    let plan = Planner.plan(state: MachineState(), reading: reading, settings: settings(), reassert: false,
+                            externalBatteryManager: nil)
+    #expect(plan.snapshot.timeToEmpty == .minutes(877))
+}
+
+@Test func aDischargeCarriesNoTimeToEmpty() {
+    // The estimate counts to 0 %, not to the discharge target (FR-PNL-7).
+    let off = PowerReading(level: 93, onAC: false, charging: false, adapterPresent: true, timeToEmpty: .minutes(300))
+    let plan = Planner.plan(state: MachineState().withDischarge(true), reading: off, settings: settings(),
+                            reassert: false, externalBatteryManager: nil)
+    #expect(plan.snapshot.mode == .discharging)
+    #expect(plan.snapshot.timeToEmpty == nil)
+}

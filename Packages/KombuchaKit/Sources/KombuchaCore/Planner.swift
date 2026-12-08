@@ -6,13 +6,17 @@ public struct PowerReading: Equatable, Sendable {
     public var temperatureCelsius: Double?
     /// Whether an adapter is connected, also while Kombucha has it switched off; nil when the registry gave no answer.
     public var adapterPresent: Bool?
+    /// macOS's estimate of the time left; nil on AC.
+    public var timeToEmpty: TimeToEmpty?
 
-    public init(level: Double, onAC: Bool, charging: Bool, temperatureCelsius: Double? = nil, adapterPresent: Bool? = nil) {
+    public init(level: Double, onAC: Bool, charging: Bool, temperatureCelsius: Double? = nil, adapterPresent: Bool? = nil,
+                timeToEmpty: TimeToEmpty? = nil) {
         self.level = level
         self.onAC = onAC
         self.charging = charging
         self.temperatureCelsius = temperatureCelsius
         self.adapterPresent = adapterPresent
+        self.timeToEmpty = timeToEmpty
     }
 }
 
@@ -83,7 +87,9 @@ public enum Planner {
                                       writePath: .unknown,
                                       externalBatteryManager: externalBatteryManager,
                                       heatHold: step.state.heatHold,
-                                      dischargeActive: step.state.dischargeActive)
+                                      dischargeActive: step.state.dischargeActive,
+                                      // During a discharge the estimate counts to 0 %, not to the target: none.
+                                      timeToEmpty: onAC ? nil : reading.timeToEmpty)
         return Plan(step: step, command: command, reason: reason, snapshot: snapshot)
     }
 }

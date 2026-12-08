@@ -17,6 +17,8 @@ public struct ChargeSnapshot: Equatable, Sendable {
     public let dischargeActive: Bool
     /// The helper can switch the adapter on this Mac and the cable can be read. Attached by the engine.
     public let adapterSwitchAvailable: Bool
+    /// macOS's estimate of the time left on battery; nil on AC and during a discharge (FR-PNL-7).
+    public let timeToEmpty: TimeToEmpty?
 
     public init(level: Double,
                 onAC: Bool,
@@ -28,7 +30,8 @@ public struct ChargeSnapshot: Equatable, Sendable {
                 externalBatteryManager: ExternalBatteryManager? = nil,
                 heatHold: Bool = false,
                 dischargeActive: Bool = false,
-                adapterSwitchAvailable: Bool = false) {
+                adapterSwitchAvailable: Bool = false,
+                timeToEmpty: TimeToEmpty? = nil) {
         self.level = level.isFinite ? min(max(level, 0), 100) : 0
         self.onAC = onAC
         self.charging = charging
@@ -40,6 +43,7 @@ public struct ChargeSnapshot: Equatable, Sendable {
         self.heatHold = heatHold
         self.dischargeActive = dischargeActive
         self.adapterSwitchAvailable = adapterSwitchAvailable
+        self.timeToEmpty = timeToEmpty
     }
 
     public var mode: Mode {
@@ -71,6 +75,7 @@ public struct ChargeSnapshot: Equatable, Sendable {
                        externalBatteryManager: externalBatteryManager,
                        heatHold: heatHold,
                        dischargeActive: dischargeActive,
-                       adapterSwitchAvailable: adapterSwitchAvailable)
+                       adapterSwitchAvailable: adapterSwitchAvailable,
+                       timeToEmpty: timeToEmpty)
     }
 }

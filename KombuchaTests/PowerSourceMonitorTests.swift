@@ -5,8 +5,10 @@ import Testing
 private func battery(current: Int? = 78,
                      maximum: Int? = 100,
                      state: String = "AC Power",
-                     charging: Bool? = false) -> [String: Any] {
+                     charging: Bool? = false,
+                     timeToEmpty: Int? = nil) -> [String: Any] {
     var description: [String: Any] = ["Type": "InternalBattery", "Power Source State": state]
+    if let timeToEmpty { description["Time to Empty"] = timeToEmpty }
     if let current { description["Current Capacity"] = current }
     if let maximum { description["Max Capacity"] = maximum }
     if let charging { description["Is Charging"] = charging }
@@ -40,6 +42,17 @@ private func battery(current: Int? = 78,
     let reading = PowerSourceMonitor.reading(from: battery(state: "Battery Power", charging: nil))
     #expect(reading?.onAC == false)
     #expect(reading?.charging == false)
+}
+
+@Test func onBatteryTheTimeToEmptyIsTheEstimateOrCalculating() {
+    #expect(PowerSourceMonitor.reading(from: battery(state: "Battery Power", timeToEmpty: 877))?.timeToEmpty
+            == .minutes(877))
+    #expect(PowerSourceMonitor.reading(from: battery(state: "Battery Power", timeToEmpty: -1))?.timeToEmpty
+            == .calculating)
+}
+
+@Test func onACThereIsNoTimeToEmpty() {
+    #expect(PowerSourceMonitor.reading(from: battery(timeToEmpty: 0))?.timeToEmpty == nil)
 }
 
 @Test func theInternalBatteryIsChosenAmongTheSources() {

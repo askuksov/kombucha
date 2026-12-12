@@ -4,6 +4,8 @@ import SwiftUI
 struct MenuBarLabel: View {
     let model: AppModel
     @AppStorage(SettingsStore.Key.showPercentageInMenuBar) private var showPercentage = false
+    @AppStorage(SettingsStore.Key.showTimeLeftInMenuBar) private var showTimeLeft = false
+    @AppStorage(SettingsStore.Key.showTemperatureInMenuBar) private var showTemperature = false
     @Environment(\.openWindow) private var openWindow
     @Environment(\.openSettings) private var openSettings
 
@@ -12,8 +14,10 @@ struct MenuBarLabel: View {
         HStack(spacing: 2) {
             Image(nsImage: MenuBarIconImage.make(icon))
                 .renderingMode(.template)
-            if showPercentage, let snapshot = model.snapshot {
-                Text(Copy.percent(snapshot.displayLevel))
+            let fields = Copy.MenuBarFields(percentage: showPercentage, timeLeft: showTimeLeft,
+                                            temperature: showTemperature)
+            if let text = Copy.menuBarText(model.snapshot, fields: fields) {
+                Text(text)
                     .monospacedDigit()
             }
         }

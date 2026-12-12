@@ -6,9 +6,11 @@ import Testing
 private let range = Thresholds.standard
 
 private func snapshot(level: Double = 78, onAC: Bool = true, charging: Bool = false, protection: Bool = true,
-                      fullCharge: Bool = false, timeToEmpty: TimeToEmpty? = nil) -> ChargeSnapshot {
+                      fullCharge: Bool = false, timeToEmpty: TimeToEmpty? = nil,
+                      temperature: Int? = nil) -> ChargeSnapshot {
     ChargeSnapshot(level: level, onAC: onAC, charging: charging, thresholds: range, protection: protection,
-                   fullChargeActive: fullCharge, writePath: .ready, timeToEmpty: timeToEmpty)
+                   fullChargeActive: fullCharge, writePath: .ready, timeToEmpty: timeToEmpty,
+                   temperatureCelsius: temperature)
 }
 
 @Test(arguments: [
@@ -119,6 +121,26 @@ func everyFailureHasItsSentence(failure: ActionFailure, sentence: String) {
     #expect(Copy.menuBarAccessibilityLabel(.firstReading) == "Kombucha")
 }
 
+@Test func theMenuBarTextJoinsTheSwitchedOnFieldsInOrder() {
+    let posix = Locale(identifier: "en_US_POSIX")
+    let all = Copy.MenuBarFields(percentage: true, timeLeft: true, temperature: true)
+    let onBattery = snapshot(onAC: false, timeToEmpty: .minutes(200), temperature: 31)
+    #expect(Copy.menuBarText(onBattery, fields: all, locale: posix) == "78%  3:20  31 °C")
+    #expect(Copy.menuBarText(onBattery, fields: Copy.MenuBarFields(temperature: true), locale: posix) == "31 °C")
+    #expect(Copy.menuBarText(onBattery, fields: Copy.MenuBarFields(), locale: posix) == nil)
+    #expect(Copy.menuBarText(nil, fields: all, locale: posix) == nil)
+}
+
+@Test func theMenuBarTextLeavesOutWhatIsNotKnown() {
+    let posix = Locale(identifier: "en_US_POSIX")
+    let all = Copy.MenuBarFields(percentage: true, timeLeft: true, temperature: true)
+    // On AC there is no estimate; while macOS calculates, the field waits; no reading, no temperature.
+    #expect(Copy.menuBarText(snapshot(temperature: 30), fields: all, locale: posix) == "78%  30 °C")
+    #expect(Copy.menuBarText(snapshot(onAC: false, timeToEmpty: .calculating), fields: all, locale: posix) == "78%")
+    #expect(Copy.menuBarText(snapshot(onAC: false, timeToEmpty: .minutes(1200)),
+                             fields: Copy.MenuBarFields(timeLeft: true), locale: posix) == "20:00")
+}
+
 @Test func healthValuesKeepTheirDecimals() {
     let posix = Locale(identifier: "en_US_POSIX")
     #expect(Copy.temperature(30.13, locale: posix) == "30.1 °C")
@@ -183,6 +205,8 @@ private func manufactured(_ year: Int, _ month: Int, _ day: Int, now: Date = kyi
     #expect(Copy.launchAtLoginRefused == "macOS will not confirm Kombucha as a login item while something for it is switched off under Login Items & Extensions. Turning it back on is something only you can do, there.")
     #expect(Copy.openLoginItems == "Open Login Items")
     #expect(Copy.showPercentage == "Show percentage in menu bar")
+    #expect(Copy.showTimeLeft == "Show time left in menu bar")
+    #expect(Copy.showTemperature == "Show temperature in menu bar")
     #expect(Copy.notificationsSection == "Notifications")
     #expect(Copy.notifyFullCharge == "When a full charge finishes")
     #expect(Copy.notifyProtectionChanges == "When protection stops or resumes")

@@ -12,6 +12,8 @@ struct GeneralTab: View {
 
     let model: AppModel
     @AppStorage(SettingsStore.Key.showPercentageInMenuBar) private var showPercentage = false
+    @AppStorage(SettingsStore.Key.showTimeLeftInMenuBar) private var showTimeLeft = false
+    @AppStorage(SettingsStore.Key.showTemperatureInMenuBar) private var showTemperature = false
     @Environment(\.appearsActive) private var appearsActive
 
     /// `notAsked` only matters while a switch is on: nothing is missing if nothing wants to notify.
@@ -42,6 +44,8 @@ struct GeneralTab: View {
                 }
                 .accessibilityElement(children: .contain)
                 Toggle(Copy.showPercentage, isOn: $showPercentage)
+                Toggle(Copy.showTimeLeft, isOn: $showTimeLeft)
+                Toggle(Copy.showTemperature, isOn: $showTemperature)
             }
             if model.languages.isSwitchable {
                 Section {

@@ -216,3 +216,20 @@ private func holding(at threshold: Int, fullCharge: Bool = false) -> MachineStat
     #expect(plan.snapshot.mode == .discharging)
     #expect(plan.snapshot.timeToEmpty == nil)
 }
+
+@Test func theSnapshotCarriesTheTemperatureInWholeDegrees() {
+    // Rounded, so a tenth of a degree does not publish a new snapshot (FR-MB-3).
+    let warm = PowerReading(level: 80, onAC: true, charging: false, temperatureCelsius: 31.46)
+    let plan = Planner.plan(state: MachineState(), reading: warm, settings: settings(), reassert: false,
+                            externalBatteryManager: nil)
+    #expect(plan.snapshot.temperatureCelsius == 31)
+    let unread = PowerReading(level: 80, onAC: true, charging: false)
+    #expect(Planner.plan(state: MachineState(), reading: unread, settings: settings(), reassert: false,
+                         externalBatteryManager: nil).snapshot.temperatureCelsius == nil)
+}
+
+@Test func wholeDegreesRoundHalfUpAndRefuseNonNumbers() {
+    #expect(ChargeSnapshot.wholeDegrees(30.5) == 31)
+    #expect(ChargeSnapshot.wholeDegrees(30.49) == 30)
+    #expect(ChargeSnapshot.wholeDegrees(.nan) == nil)
+}

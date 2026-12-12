@@ -39,6 +39,8 @@ final class SettingsStore: SettingsStoring, UISettingsStoring, UpdateStateStorin
         static let upperThreshold = "upperThreshold"
         static let batteryProtection = "batteryProtection"
         static let showPercentageInMenuBar = "showPercentageInMenuBar"
+        static let showTimeLeftInMenuBar = "showTimeLeftInMenuBar"
+        static let showTemperatureInMenuBar = "showTemperatureInMenuBar"
         static let notifyFullChargeFinished = "notifyFullChargeFinished"
         static let notifyProtectionChanges = "notifyProtectionChanges"
         static let notifyBatteryAttention = "notifyBatteryAttention"

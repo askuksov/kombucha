@@ -89,7 +89,8 @@ public enum Planner {
                                       heatHold: step.state.heatHold,
                                       dischargeActive: step.state.dischargeActive,
                                       // During a discharge the estimate counts to 0 %, not to the target: none.
-                                      timeToEmpty: onAC ? nil : reading.timeToEmpty)
+                                      timeToEmpty: onAC ? nil : reading.timeToEmpty,
+                                      temperatureCelsius: reading.temperatureCelsius.flatMap(ChargeSnapshot.wholeDegrees))
         return Plan(step: step, command: command, reason: reason, snapshot: snapshot)
     }
 }

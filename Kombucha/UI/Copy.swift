@@ -180,6 +180,32 @@ enum Copy {
             return String(localized: "\(duration) left")
         }
     }
+
+    /// The fields the user switched on for the menu bar (FR-MB-3).
+    struct MenuBarFields: Equatable {
+        var percentage = false
+        var timeLeft = false
+        var temperature = false
+    }
+
+    /// The text beside the menu bar symbol: level, time left, temperature, in that order, each only when switched
+    /// on and known. Nil when nothing is to show. Built from the snapshot only, so it changes when a shown value does.
+    static func menuBarText(_ snapshot: ChargeSnapshot?, fields: MenuBarFields, locale: Locale = .current) -> String? {
+        guard let snapshot else { return nil }
+        var parts: [String] = []
+        if fields.percentage {
+            parts.append(percent(snapshot.displayLevel))
+        }
+        // Only a real estimate: "Calculating" would be too wide for the bar, so the field waits for one.
+        if fields.timeLeft, case .minutes(let minutes) = snapshot.timeToEmpty {
+            parts.append(Duration.seconds(minutes * 60).formatted(.time(pattern: .hourMinute).locale(locale)))
+        }
+        if fields.temperature, let celsius = snapshot.temperatureCelsius {
+            parts.append(menuBarTemperature(celsius, locale: locale))
+        }
+        return parts.isEmpty ? nil : parts.joined(separator: "  ")
+    }
+
     static func sliderAccessibilityValue(_ value: Int) -> String { String(localized: "\(value) percent") }
 
     // MARK: Settings — Helper
@@ -256,6 +282,11 @@ enum Copy {
         }
     }
 
+    /// Whole degrees for the menu bar, through the same catalog entry as the Battery tab's value.
+    static func menuBarTemperature(_ celsius: Int, locale: Locale = .current) -> String {
+        let value = celsius.formatted(.number.locale(locale))
+        return String(localized: "\(value) °C")
+    }
     static func temperature(_ celsius: Double, locale: Locale = .current) -> String {
         let value = celsius.formatted(.number.precision(.fractionLength(1)).locale(locale))
         return String(localized: "\(value) °C")
@@ -376,6 +407,8 @@ enum Copy {
     }
     static var openLoginItems: String { String(localized: "Open Login Items") }
     static var showPercentage: String { String(localized: "Show percentage in menu bar") }
+    static var showTimeLeft: String { String(localized: "Show time left in menu bar") }
+    static var showTemperature: String { String(localized: "Show temperature in menu bar") }
     static var notificationsSection: String { String(localized: "Notifications") }
     static var notifyFullCharge: String { String(localized: "When a full charge finishes") }
     static var notifyProtectionChanges: String { String(localized: "When protection stops or resumes") }

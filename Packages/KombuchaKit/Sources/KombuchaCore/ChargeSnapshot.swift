@@ -19,6 +19,8 @@ public struct ChargeSnapshot: Equatable, Sendable {
     public let adapterSwitchAvailable: Bool
     /// macOS's estimate of the time left on battery; nil on AC and during a discharge (FR-PNL-7).
     public let timeToEmpty: TimeToEmpty?
+    /// The battery temperature rounded to whole °C, so a snapshot changes only when the shown value does (FR-MB-3).
+    public let temperatureCelsius: Int?
 
     public init(level: Double,
                 onAC: Bool,
@@ -31,7 +33,8 @@ public struct ChargeSnapshot: Equatable, Sendable {
                 heatHold: Bool = false,
                 dischargeActive: Bool = false,
                 adapterSwitchAvailable: Bool = false,
-                timeToEmpty: TimeToEmpty? = nil) {
+                timeToEmpty: TimeToEmpty? = nil,
+                temperatureCelsius: Int? = nil) {
         self.level = level.isFinite ? min(max(level, 0), 100) : 0
         self.onAC = onAC
         self.charging = charging
@@ -44,6 +47,7 @@ public struct ChargeSnapshot: Equatable, Sendable {
         self.dischargeActive = dischargeActive
         self.adapterSwitchAvailable = adapterSwitchAvailable
         self.timeToEmpty = timeToEmpty
+        self.temperatureCelsius = temperatureCelsius
     }
 
     public var mode: Mode {
@@ -54,6 +58,11 @@ public struct ChargeSnapshot: Equatable, Sendable {
     public var mayManage: Bool { writePath == .ready && externalBatteryManager == nil }
 
     public var displayLevel: Int { Int(level.rounded()) }
+
+    /// Whole degrees for the snapshot; nil for a reading that is not a finite number.
+    public static func wholeDegrees(_ celsius: Double) -> Int? {
+        celsius.isFinite ? Int(celsius.rounded()) : nil
+    }
 
     public func withWritePath(_ path: WritePath) -> ChargeSnapshot {
         copy(writePath: path, dischargeActive: dischargeActive, adapterSwitchAvailable: adapterSwitchAvailable)
@@ -76,6 +85,7 @@ public struct ChargeSnapshot: Equatable, Sendable {
                        heatHold: heatHold,
                        dischargeActive: dischargeActive,
                        adapterSwitchAvailable: adapterSwitchAvailable,
-                       timeToEmpty: timeToEmpty)
+                       timeToEmpty: timeToEmpty,
+                       temperatureCelsius: temperatureCelsius)
     }
 }

@@ -15,6 +15,7 @@ struct AppLanguages {
     }
 
     static let key = "AppleLanguages"
+    static let textDirectionKey = "AppleTextDirection"
 
     /// Empty when there is nothing to choose between.
     let languages: [Language]
@@ -26,8 +27,8 @@ struct AppLanguages {
     init(available: [String], defaults: UserDefaults, domain: String) {
         let codes = Set(available).subtracting(["Base"]).sorted()
         self.codes = codes
-        // Ordered by native name in the root collation: Latin, then Cyrillic, then Hangul and Han. A fixed locale keeps
-        // the order the same whatever language the user runs.
+        // Ordered by native name in the root collation: Latin, then Cyrillic, Hebrew, Arabic, Hangul and Han. A fixed
+        // locale keeps the order the same whatever language the user runs.
         let root = Locale(identifier: "")
         self.languages = codes.count < 2 ? [] : codes.map { Language(code: $0, name: Self.nativeName($0)) }
             .sorted { $0.name.compare($1.name, locale: root) == .orderedAscending }
@@ -40,6 +41,14 @@ struct AppLanguages {
     static var current: AppLanguages {
         AppLanguages(available: Bundle.main.localizations, defaults: .standard,
                      domain: Bundle.main.bundleIdentifier ?? "")
+    }
+
+    /// Lets the interface mirror in Arabic and Hebrew. Without this key AppKit mirrors only when the Mac itself runs in
+    /// a right-to-left language, not when the language is chosen for this app alone. A left-to-right language ignores
+    /// it. AppKit reads stored values only (a registered default has no effect), and once, so call it before the first
+    /// window.
+    static func allowMirroring(in defaults: UserDefaults) {
+        defaults.set(true, forKey: textDirectionKey)
     }
 
     var isSwitchable: Bool { !languages.isEmpty }

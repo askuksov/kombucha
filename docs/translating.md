@@ -25,8 +25,14 @@ order, number them: English `%@ of %@` can become `%2$@ von %1$@`. A literal per
 
 A string with a count uses the catalog's "Vary by Plural". Give every plural category your language needs (German,
 Dutch, Danish, Swedish, Norwegian, Finnish and Turkish have `one` and `other`; French, Spanish, Italian and Portuguese
-also have `many`; Ukrainian, Polish and Czech have `few` and `many`; Chinese, Japanese and Korean have only `other`). The catalog test fails if one form is
+also have `many`; Ukrainian, Polish and Czech have `few` and `many`; Hebrew has
+`one`, `two` and `other`; Arabic has all six; Chinese, Japanese and Korean have only `other`). The catalog test fails if one form is
 empty.
+
+Arabic and Hebrew mirror the interface by themselves; only the two History charts keep time running left to right. A
+range such as `%1$lld–%2$lld%%` or a command inside a right-to-left sentence is wrapped in the invisible marks U+2066
+and U+2069, or it would be shown reversed. Arabic also wraps `°C` values and puts U+200E on both sides of the dash in
+a range, because Arabic digits reverse around it.
 
 ## 4. What not to translate
 

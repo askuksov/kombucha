@@ -65,6 +65,8 @@ struct HistoryLevelChart: View {
         .chartOverlay { proxy in pointer(proxy) }
         .overlay { if chart.buckets.isEmpty { emptyNote } }
         .frame(height: 220)
+        // Time runs left to right in every language; a mirrored chart would also misplace the hatch and the pointer.
+        .environment(\.layoutDirection, .leftToRight)
         .accessibilityLabel(Copy.levelSection)
         .accessibilityValue(chart.summary.map { Copy.historySummary(restedPercent: $0.restedPercent, recorded: $0.recorded) }
                             ?? Copy.historyNothingRecorded(days: Int(chart.range.span / 86_400)))

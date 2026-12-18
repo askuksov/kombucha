@@ -31,6 +31,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         super.init()
         Self.current = self
         if LaunchContext.current() == .app {
+            AppLanguages.allowMirroring(in: .standard)
             AppDependencyManager.shared.add(dependency: gateway as any EngineGateway)
             registeredGateway = true
         }

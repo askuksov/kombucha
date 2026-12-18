@@ -36,9 +36,9 @@ private func storedCodes(_ defaults: UserDefaults, _ suite: String) -> [String]?
 @Test func languagesAreOrderedByTheirOwnNames() {
     let (defaults, suite) = freshDefaults()
     defer { defaults.removePersistentDomain(forName: suite) }
-    let languages = AppLanguages(available: ["zh-Hant", "ko", "pt-BR", "ja", "en", "uk", "zh-Hans", "it"],
+    let languages = AppLanguages(available: ["zh-Hant", "ko", "ar", "pt-BR", "ja", "en", "he", "uk", "zh-Hans", "it"],
                                  defaults: defaults, domain: suite)
-    #expect(languages.languages.map(\.code) == ["en", "it", "pt-BR", "uk", "ko", "ja", "zh-Hans", "zh-Hant"])
+    #expect(languages.languages.map(\.code) == ["en", "it", "pt-BR", "uk", "he", "ar", "ko", "ja", "zh-Hans", "zh-Hant"])
 }
 
 @Test func nothingStoredReadsAsSystemDefault() {
@@ -155,4 +155,14 @@ private func storedCodes(_ defaults: UserDefaults, _ suite: String) -> [String]?
     languages.select(.system)
     #expect(storedCodes(defaults, suite) == ["fr"])
     #expect(languages.selection == .system)
+}
+
+@Test func mirroringIsStoredAndIsNotALanguageChoice() {
+    let (defaults, suite) = freshDefaults()
+    defer { defaults.removePersistentDomain(forName: suite) }
+    AppLanguages.allowMirroring(in: defaults)
+    #expect(defaults.persistentDomain(forName: suite)?[AppLanguages.textDirectionKey] as? Bool == true)
+    let languages = AppLanguages(available: ["en", "ar"], defaults: defaults, domain: suite)
+    #expect(languages.selection == .system)
+    #expect(storedCodes(defaults, suite) == nil)
 }

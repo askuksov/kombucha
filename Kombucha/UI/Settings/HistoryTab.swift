@@ -116,6 +116,8 @@ struct HistoryTab: View {
                     }
                 }
                 .frame(height: 120)
+                // As in the level chart: time runs left to right in every language.
+                .environment(\.layoutDirection, .leftToRight)
                 .accessibilityLabel(Copy.maximumCapacity)
             }
         } header: {

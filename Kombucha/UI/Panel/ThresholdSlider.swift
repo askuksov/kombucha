@@ -11,6 +11,7 @@ struct ThresholdSlider: View {
     let clamp: @MainActor (Int) -> Int
     let commit: @MainActor (Int) -> Void
 
+    @Environment(\.layoutDirection) private var layoutDirection
     @State private var draft: Int?
 
     private nonisolated static let height: CGFloat = 22
@@ -42,7 +43,8 @@ struct ThresholdSlider: View {
                 .contentShape(Rectangle())
                 .gesture(DragGesture(minimumDistance: 0)
                     .onChanged { drag in
-                        draft = clamp(Self.value(forX: drag.location.x, width: proxy.size.width, bounds: bounds))
+                        let x = Self.leadingX(of: drag.location.x, width: proxy.size.width, direction: layoutDirection)
+                        draft = clamp(Self.value(forX: x, width: proxy.size.width, bounds: bounds))
                     }
                     .onEnded { _ in
                         if let draft { commit(draft) }
@@ -64,7 +66,14 @@ struct ThresholdSlider: View {
         }
     }
 
-    /// The whole percent under a touch at `x`; the thumb's centre travels between half a thumb from each end.
+    /// A touch's distance from the leading edge. SwiftUI mirrors the drawing in a right-to-left language, but the
+    /// gesture still counts from the left.
+    nonisolated static func leadingX(of x: CGFloat, width: CGFloat, direction: LayoutDirection) -> CGFloat {
+        direction == .rightToLeft ? width - x : x
+    }
+
+    /// The whole percent under a touch at `x` from the leading edge; the thumb's centre travels between half
+    /// a thumb from each end.
     nonisolated static func value(forX x: CGFloat, width: CGFloat, bounds: ClosedRange<Int>) -> Int {
         let travel = width - height
         guard travel > 0 else { return bounds.lowerBound }

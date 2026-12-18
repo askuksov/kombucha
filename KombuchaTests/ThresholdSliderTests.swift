@@ -1,4 +1,4 @@
-import CoreGraphics
+import SwiftUI
 import Testing
 @testable import Kombucha
 
@@ -34,4 +34,9 @@ func theThumbOffsetMapsBackToTheSamePercent(percent: Int) {
 @Test func theThumbOffsetStaysInsideTheTrack() {
     #expect(ThresholdSlider.thumbOffset(of: 0, width: width, bounds: bounds) == 0)
     #expect(ThresholdSlider.thumbOffset(of: 500, width: width, bounds: bounds) == 100)
+}
+
+@Test func aTouchIsMeasuredFromTheLeadingEdge() {
+    #expect(ThresholdSlider.leadingX(of: 30, width: width, direction: .leftToRight) == 30)
+    #expect(ThresholdSlider.leadingX(of: 30, width: width, direction: .rightToLeft) == width - 30)
 }

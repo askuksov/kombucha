@@ -29,7 +29,8 @@ private struct MenuRow: View {
             HStack {
                 Text(title)
                 Spacer()
-                Text(verbatim: "⌘\(String(key).uppercased())")
+                // The marks keep the order left to right: an Arabic or Hebrew panel would show "⌘," as ",⌘".
+                Text(verbatim: "\u{2066}⌘\(String(key).uppercased())\u{2069}")
                     .foregroundStyle(.secondary)
             }
             .padding(.horizontal, 6)

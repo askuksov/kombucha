@@ -116,6 +116,18 @@
             "state" : "translated",
             "value" : "%@ V"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ V"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ V"
+          }
         }
       }
     },
@@ -230,6 +242,18 @@
           }
         },
         "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ W"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ W"
+          }
+        },
+        "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ W"
@@ -352,6 +376,18 @@
             "state" : "translated",
             "value" : "Aplikace %@ běží"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التطبيق %@ قيد التشغيل"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היישום %@ פועל"
+          }
         }
       }
     },
@@ -469,6 +505,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zbývá %@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المتبقي: %@"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נותרו %@"
           }
         }
       }
@@ -588,6 +636,18 @@
             "state" : "translated",
             "value" : "%@ °C"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⁦%@°C⁩"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@°C"
+          }
         }
       }
     },
@@ -705,6 +765,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld d"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld ي"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld י׳"
           }
         }
       }
@@ -824,6 +896,18 @@
             "state" : "translated",
             "value" : "%lld h"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld س"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld שע׳"
+          }
         }
       }
     },
@@ -941,6 +1025,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld min"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld د"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld דק׳"
           }
         }
       }
@@ -1228,6 +1324,72 @@
               }
             }
           }
+        },
+        "ar" : {
+          "variations" : {
+            "plural" : {
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld بالمئة"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld بالمئة"
+                }
+              },
+              "two" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld بالمئة"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld بالمئة"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld بالمئة"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld بالمئة"
+                }
+              }
+            }
+          }
+        },
+        "he" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "אחוז אחד"
+                }
+              },
+              "two" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "שני אחוזים"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld אחוז"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -1345,6 +1507,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld %%"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
           }
         }
       }
@@ -1464,6 +1638,18 @@
             "state" : "translated",
             "value" : "%1$lld–%2$lld %%"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⁦%1$lld‎–‎%2$lld%%⁩"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⁦%1$lld–%2$lld%%⁩"
+          }
         }
       }
     },
@@ -1581,6 +1767,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "30 dní"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 يومًا"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 יום"
           }
         }
       }
@@ -1700,6 +1898,18 @@
             "state" : "translated",
             "value" : "7 dní"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 أيام"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 ימים"
+          }
         }
       }
     },
@@ -1817,6 +2027,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Informace"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حول"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מידע"
           }
         }
       }
@@ -1936,6 +2158,18 @@
             "state" : "translated",
             "value" : "Adaptér"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "محوّل الطاقة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ספק כוח"
+          }
         }
       }
     },
@@ -2053,6 +2287,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Povolit oznámení"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السماح بالإشعارات"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התרת עדכונים"
           }
         }
       }
@@ -2172,6 +2418,18 @@
             "state" : "translated",
             "value" : "Aplikace, které máte spuštěné. Systémové procesy se nezobrazují."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التطبيقات التي تشغّلها. لا تظهر عمليات النظام."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "יישומים שהפעלת. תהליכי מערכת אינם מוצגים."
+          }
         }
       }
     },
@@ -2289,6 +2547,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Baterie"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البطارية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סוללה"
           }
         }
       }
@@ -2408,6 +2678,18 @@
             "state" : "translated",
             "value" : "Kondice baterie"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حالة البطارية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בריאות הסוללה"
+          }
         }
       }
     },
@@ -2525,6 +2807,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ochrana baterie"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حماية البطارية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הגנה על הסוללה"
           }
         }
       }
@@ -2644,6 +2938,18 @@
             "state" : "translated",
             "value" : "Klid baterie"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "راحة البطارية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מנוחת סוללה"
+          }
         }
       }
     },
@@ -2761,6 +3067,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Klid baterie: %1$@ z %2$@ záznamu"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "راحة البطارية %1$@ من المدة المسجَّلة (%2$@)"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מנוחת סוללה: %1$@ מתוך %2$@ שתועדו"
           }
         }
       }
@@ -2880,6 +3198,18 @@
             "state" : "translated",
             "value" : "Klid baterie: Mac běží přímo z adaptéru a článkem neprochází žádný proud."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "راحة البطارية: يعمل الـ Mac مباشرةً من محوّل الطاقة ولا يمر أي تيار عبر الخلية."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מנוחת סוללה: ה-Mac פועל ישירות מספק הכוח ושום זרם אינו עובר דרך תא הסוללה."
+          }
         }
       }
     },
@@ -2997,6 +3327,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stav baterie"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الوضع الحالي للبطارية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מצב הסוללה"
           }
         }
       }
@@ -3116,6 +3458,18 @@
             "state" : "translated",
             "value" : "Nabití baterie: %1$lld %%"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البطارية عند %1$lld%%"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסוללה ב-%1$lld%%"
+          }
         }
       }
     },
@@ -3233,6 +3587,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nabití baterie: %1$lld %%. %2$@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البطارية عند %1$lld%%. %2$@"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסוללה ב-%1$lld%%. %2$@"
           }
         }
       }
@@ -3352,6 +3718,18 @@
             "state" : "translated",
             "value" : "Kapacita baterie klesla"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انخفضت قدرة البطارية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קיבולת הסוללה ירדה"
+          }
         }
       }
     },
@@ -3469,6 +3847,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nabíjecí limit baterie pro macOS"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ضبط حد شحن البطارية على macOS"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הגבלת טעינת הסוללה עבור macOS"
           }
         }
       }
@@ -3588,6 +3978,18 @@
             "state" : "translated",
             "value" : "Baterie je horká"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البطارية ساخنة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסוללה חמה"
+          }
         }
       }
     },
@@ -3705,6 +4107,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ochrana baterie obnovena"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استؤنفت حماية البطارية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ההגנה על הסוללה התחדשה"
           }
         }
       }
@@ -3824,6 +4238,18 @@
             "state" : "translated",
             "value" : "Ochrana baterie zastavena"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "توقفت حماية البطارية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ההגנה על הסוללה נפסקה"
+          }
         }
       }
     },
@@ -3941,6 +4367,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mezi úrovněmi, při kterých se nabíjení zastaví a obnoví, je baterie v klidu: Mac běží přímo z adaptéru a článkem neprochází žádný proud."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بين مستويي الإيقاف والاستئناف ترتاح البطارية: يعمل الـ Mac مباشرةً من محوّل الطاقة ولا يمر أي تيار عبر الخلية."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בין רמת העצירה לרמת החידוש הסוללה במנוחה: ה-Mac פועל ישירות מספק הכוח ושום זרם אינו עובר דרך תא הסוללה."
           }
         }
       }
@@ -4060,6 +4498,18 @@
             "state" : "translated",
             "value" : "Pomocný program pro nabíjení"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أداة الشحن المساعدة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רכיב העזר לטעינה"
+          }
         }
       }
     },
@@ -4177,6 +4627,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nabíjecí limit"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حد الشحن"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מגבלת טעינה"
           }
         }
       }
@@ -4296,6 +4758,18 @@
             "state" : "translated",
             "value" : "Úroveň nabití"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مستوى الشحن"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רמת הטעינה"
+          }
         }
       }
     },
@@ -4413,6 +4887,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nabíjecí limit se nedodržuje"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حد الشحن غير مطبَّق"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מגבלת הטעינה אינה נשמרת"
           }
         }
       }
@@ -4532,6 +5018,18 @@
             "state" : "translated",
             "value" : "Jednorázově nabít na 100 %"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الشحن إلى 100% مرة واحدة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טעינה חד-פעמית ל-100%"
+          }
         }
       }
     },
@@ -4649,6 +5147,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nabíjení"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجري الشحن"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בטעינה"
           }
         }
       }
@@ -4768,6 +5278,18 @@
             "state" : "translated",
             "value" : "Nabíjí se až na 100 %. Při připojeném adaptéru zůstává baterie na plném napětí."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجري الشحن حتى 100%. تبقى البطارية على الجهد الكهربائي الكامل أثناء توصيل محوّل الطاقة."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הטעינה נמשכת עד ל-100%. הסוללה נשארת במתח מלא כל עוד ספק הכוח מחובר."
+          }
         }
       }
     },
@@ -4885,6 +5407,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nabíjení pozastaveno"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الشحن متوقف مؤقتًا"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הטעינה מושהית"
           }
         }
       }
@@ -5004,6 +5538,18 @@
             "state" : "translated",
             "value" : "Nabíjení pozastaveno: baterie je horká"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الشحن متوقف مؤقتًا: البطارية ساخنة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הטעינה מושהית: הסוללה חמה"
+          }
         }
       }
     },
@@ -5121,6 +5667,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Výpočet zbývajícího času…"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ حساب الوقت المتبقي…"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מתבצע חישוב הזמן שנותר…"
           }
         }
       }
@@ -5240,6 +5798,18 @@
             "state" : "translated",
             "value" : "Nabíjení na 100 %"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجري الشحن إلى 100%"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טעינה ל-100%"
+          }
         }
       }
     },
@@ -5357,6 +5927,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nabíjení na 100 %: do odpojení adaptéru"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجري الشحن إلى 100%: ينتهي عند فصل محوّل الطاقة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טעינה ל-100%: תסתיים בניתוק ספק הכוח"
           }
         }
       }
@@ -5476,6 +6058,18 @@
             "state" : "translated",
             "value" : "Nabíjení: dobíjení na %lld %%"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجري الشحن: استكمال الشحن إلى %lld%%"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בטעינה: השלמה ל-%lld%%"
+          }
         }
       }
     },
@@ -5593,6 +6187,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vyhledat aktualizace"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التحقق من وجود تحديثات"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חיפוש עדכוני תוכנה"
           }
         }
       }
@@ -5712,6 +6318,18 @@
             "state" : "translated",
             "value" : "Denně vyhledávat aktualizace"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التحقق من وجود تحديثات يوميًا"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חיפוש יומי של עדכוני תוכנה"
+          }
         }
       }
     },
@@ -5829,6 +6447,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kontrola…"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ التحقق…"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מתבצעת בדיקה…"
           }
         }
       }
@@ -5948,6 +6578,18 @@
             "state" : "translated",
             "value" : "Kliknutím na symbol baterie aplikace Kombucha v horní části obrazovky zobrazíte úroveň nabití a můžete nastavit limit."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انقر على رمز البطارية الخاص بـ Kombucha في أعلى الشاشة لمعرفة مستوى الشحن وتعيين الحد."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לחיצה על סמל הסוללה של Kombucha בחלק העליון של המסך מציגה את רמת הטעינה ומאפשרת להגדיר את המגבלה."
+          }
         }
       }
     },
@@ -6065,6 +6707,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zavřít"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إغلاق"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סגירה"
           }
         }
       }
@@ -6184,6 +6838,18 @@
             "state" : "translated",
             "value" : "Stav"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحالة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מצב"
+          }
         }
       }
     },
@@ -6301,6 +6967,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aktualizace se nepodařilo vyhledat."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذر التحقق من وجود تحديثات."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא ניתן היה לחפש עדכוני תוכנה."
           }
         }
       }
@@ -6420,6 +7098,18 @@
             "state" : "translated",
             "value" : "Aktuální limit: %1$lld–%2$lld %%"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحد الحالي: ⁦%1$lld‎–‎%2$lld%%⁩"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מגבלה נוכחית: ⁦%1$lld–%2$lld%%⁩"
+          }
         }
       }
     },
@@ -6537,6 +7227,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Počet cyklů"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عدد الدورات"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ספירת המחזורים"
           }
         }
       }
@@ -6656,6 +7358,18 @@
             "state" : "translated",
             "value" : "Vybít na %lld %%"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التفريغ إلى %lld%%"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פריקה ל-%lld%%"
+          }
         }
       }
     },
@@ -6773,6 +7487,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vybíjení"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجري التفريغ"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בפריקה"
           }
         }
       }
@@ -6892,6 +7618,18 @@
             "state" : "translated",
             "value" : "Vybíjení: provoz na baterii do %lld %%"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجري التفريغ: التشغيل على طاقة البطارية حتى %lld%%"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בפריקה: פועל על סוללה עד %lld%%"
+          }
         }
       }
     },
@@ -7009,6 +7747,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dokumentace"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الوثائق"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תיעוד"
           }
         }
       }
@@ -7128,6 +7878,18 @@
             "state" : "translated",
             "value" : "Hotovo"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סיום"
+          }
         }
       }
     },
@@ -7245,6 +8007,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Plné nabití"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الشحن الكامل"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טעינה מלאה"
           }
         }
       }
@@ -7364,6 +8138,18 @@
             "state" : "translated",
             "value" : "Plně nabito"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الشحن بالكامل"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טעונה במלואה"
+          }
         }
       }
     },
@@ -7481,6 +8267,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Obecné"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عام"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כללי"
           }
         }
       }
@@ -7600,6 +8398,18 @@
             "state" : "translated",
             "value" : "Získat stav baterie"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إحضار الوضع الحالي للبطارية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קבלת מצב הסוללה"
+          }
         }
       }
     },
@@ -7717,6 +8527,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pomocný program"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الأداة المساعدة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רכיב עזר"
           }
         }
       }
@@ -7836,6 +8658,18 @@
             "state" : "translated",
             "value" : "Historie"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السجل"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היסטוריה"
+          }
         }
       }
     },
@@ -7953,6 +8787,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "K dodržování nabíjecího limitu je potřeba malý pomocný program spuštěný jako root. Nainstalujte ho jednou – macOS vás požádá o povolení a nic dalšího se nezmění."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتطلب تطبيق حد الشحن أداة مساعدة صغيرة تعمل بصلاحيات root. ثبّتها مرة واحدة، وسيطلب منك macOS السماح بها، ولن يتغير أي شيء آخر."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כדי לשמור על מגבלת טעינה נדרש רכיב עזר קטן שפועל כ-root. יש להתקין אותו פעם אחת — מערכת macOS תבקש ממך לאשר אותו, ושום דבר אחר לא ישתנה."
           }
         }
       }
@@ -8072,6 +8918,18 @@
             "state" : "translated",
             "value" : "Limit se dodržuje"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجري تطبيق الحد"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "המגבלה נשמרת"
+          }
         }
       }
     },
@@ -8189,6 +9047,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Podrobnosti zobrazíte najetím ukazatele nebo tažením."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرّر المؤشر أو اسحب لعرض التفاصيل."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לפרטים, יש להעביר את הסמן מעל הגרף או לגרור."
           }
         }
       }
@@ -8308,6 +9178,18 @@
             "state" : "translated",
             "value" : "Instalovat pomocný program"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تثبيت الأداة المساعدة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התקנת רכיב העזר"
+          }
         }
       }
     },
@@ -8425,6 +9307,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nainstalujte pomocný program pro nabíjení"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تثبيت أداة الشحن المساعدة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התקנת רכיב העזר לטעינה"
           }
         }
       }
@@ -8544,6 +9438,18 @@
             "state" : "translated",
             "value" : "Instalace přes Homebrew? Spusťte brew upgrade --cask kombucha."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل ثبّتَّ التطبيق باستخدام Homebrew؟ شغّل الأمر ⁦brew upgrade --cask kombucha⁩."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ההתקנה בוצעה באמצעות Homebrew? יש להריץ את הפקודה ⁦brew upgrade --cask kombucha⁩."
+          }
         }
       }
     },
@@ -8661,6 +9567,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Uchovává se na tomto Macu 30 dní a nikdy ho neopustí."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يُحفظ السجل على هذا الـ Mac لمدة 30 يومًا، ولا يغادره أبدًا."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הנתונים נשמרים ב-Mac הזה למשך 30 יום ולעולם אינם יוצאים ממנו."
           }
         }
       }
@@ -8780,6 +9698,18 @@
             "state" : "translated",
             "value" : "Kombucha %@ je k dispozici"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتوفر Kombucha %@"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "גירסה %@ של Kombucha זמינה"
+          }
         }
       }
     },
@@ -8897,6 +9827,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha %@ je k dispozici."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتوفر Kombucha %@."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "גירסה %@ של Kombucha זמינה."
           }
         }
       }
@@ -9016,6 +9958,18 @@
             "state" : "translated",
             "value" : "Kombucha jednou denně kontaktuje GitHub a zjišťuje, zda je k dispozici nová verze. Nic dalšího se neodesílá."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتصل Kombucha بـ GitHub مرة واحدة يوميًا للبحث عن إصدار جديد. ولا يُرسَل أي شيء آخر."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פעם ביום Kombucha פונה ל-GitHub כדי לבדוק אם יש גירסה חדשה. שום דבר אחר אינו נשלח."
+          }
         }
       }
     },
@@ -9133,6 +10087,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Řízení nabíjení aplikaci Kombucha neodpovědělo. Aktuální stav uvidíte, když znovu otevřete panel."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يتلقَّ Kombucha ردًا من وحدة التحكم بالشحن. افتح اللوحة مجددًا لمعرفة الوضع الحالي."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא התקבלה ב-Kombucha תגובה מבקר הטעינה. יש לפתוח שוב את החלונית כדי לראות מה המצב הנוכחי."
           }
         }
       }
@@ -9252,6 +10218,18 @@
             "state" : "translated",
             "value" : "Kombucha zatím nemá pomocný program"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد أداة مساعدة لـ Kombucha بعد"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ל-Kombucha עדיין אין רכיב עזר"
+          }
         }
       }
     },
@@ -9369,6 +10347,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha zatím nepožádala o povolení zasílat oznámení."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يطلب Kombucha إذنًا بإرسال الإشعارات بعد."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היישום Kombucha עדיין לא ביקש הרשאה לשלוח עדכונים."
           }
         }
       }
@@ -9488,6 +10478,18 @@
             "state" : "translated",
             "value" : "Kombucha znovu dodržuje váš rozsah %1$lld–%2$lld %%."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عاد Kombucha إلى النطاق الذي حددته: ⁦%1$lld‎–‎%2$lld%%⁩."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היישום Kombucha חזר לטווח שלך: ⁦%1$lld–%2$lld%%⁩."
+          }
         }
       }
     },
@@ -9605,6 +10607,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha znovu dodržuje váš nabíjecí limit."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يطبّق Kombucha حد الشحن الذي حددته من جديد."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היישום Kombucha שוב שומר על מגבלת הטעינה שלך."
           }
         }
       }
@@ -9724,6 +10738,18 @@
             "state" : "translated",
             "value" : "Kombucha se ještě spouští. Zkuste to za chvíli znovu."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يزال Kombucha قيد بدء التشغيل. حاول مرة أخرى بعد لحظات."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הפעלת Kombucha עדיין מתבצעת. יש לנסות שוב בעוד רגע."
+          }
         }
       }
     },
@@ -9841,6 +10867,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha je aktuální."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لديك أحدث إصدار من Kombucha."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היישום Kombucha מעודכן."
           }
         }
       }
@@ -9960,6 +10998,18 @@
             "state" : "translated",
             "value" : "Kombucha je v řádku nabídek"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يوجد Kombucha في شريط القائمة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היישום Kombucha נמצא בשורת התפריטים"
+          }
         }
       }
     },
@@ -10077,6 +11127,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha chrání baterii, jen když je spuštěná."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يحمي Kombucha البطارية إلا أثناء تشغيله."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היישום Kombucha מגן על הסוללה רק כשהוא פועל."
           }
         }
       }
@@ -10196,6 +11258,18 @@
             "state" : "translated",
             "value" : "Kombucha zaznamenává údaje, když Mac není v režimu spánku."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يسجّل Kombucha البيانات ما دام الـ Mac نشطًا."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היישום Kombucha מתעד נתונים כל עוד ה-Mac אינו במצב שינה."
+          }
         }
       }
     },
@@ -10313,6 +11387,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha použije nový jazyk po opětovném spuštění."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يستخدم Kombucha اللغة الجديدة بعد إعادة تشغيله."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היישום Kombucha ישתמש בשפה החדשה לאחר הפעלה מחדש."
           }
         }
       }
@@ -10432,6 +11518,18 @@
             "state" : "translated",
             "value" : "Kombucha nebude na tomto Macu nabíjení měnit."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لن يغيّر Kombucha الشحن على هذا الـ Mac."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "היישום Kombucha לא ישנה את הטעינה ב-Mac הזה."
+          }
         }
       }
     },
@@ -10546,6 +11644,18 @@
           }
         },
         "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha, %@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha، %@"
+          }
+        },
+        "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha, %@"
@@ -10668,6 +11778,18 @@
             "state" : "translated",
             "value" : "Kombucha, %1$lld %%, %2$@"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha، %1$lld%%، %2$@"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kombucha, %1$lld%%, %2$@"
+          }
         }
       }
     },
@@ -10785,6 +11907,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Jazyk"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اللغة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שפה"
           }
         }
       }
@@ -10904,6 +12038,18 @@
             "state" : "translated",
             "value" : "Otevřít při přihlášení"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح عند الدخول"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פתיחה בעת ההתחברות"
+          }
         }
       }
     },
@@ -11021,6 +12167,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Úroveň nabití"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مستوى الشحن"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רמת הטעינה"
           }
         }
       }
@@ -11140,6 +12298,18 @@
             "state" : "translated",
             "value" : "Licence: MIT License"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الترخيص: MIT License"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רישיון: MIT License"
+          }
         }
       }
     },
@@ -11257,6 +12427,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Maximální kapacita"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحد الأقصى للقدرة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קיבולת מרבית"
           }
         }
       }
@@ -11376,6 +12558,18 @@
             "state" : "translated",
             "value" : "Maximální kapacita je nyní %1$lld %% (dříve %2$lld %%)."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أصبح الحد الأقصى للقدرة %1$lld%% بعد أن كان %2$lld%%."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הקיבולת המרבית היא כעת %1$lld%%, לעומת %2$lld%% קודם לכן."
+          }
         }
       }
     },
@@ -11493,6 +12687,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Měření…"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ القياس…"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מתבצעת מדידה…"
           }
         }
       }
@@ -11612,6 +12818,18 @@
             "state" : "translated",
             "value" : "Režim"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "النمط"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מצב"
+          }
         }
       }
     },
@@ -11729,6 +12947,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Žádná data"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد بيانات"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין נתונים"
           }
         }
       }
@@ -11848,6 +13078,18 @@
             "state" : "translated",
             "value" : "Zatím žádná historie. Kombucha zaznamenává údaje o baterii, když je spuštěná."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يوجد سجل بعد. يسجّل Kombucha بيانات البطارية أثناء تشغيله."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין עדיין היסטוריה. היישום Kombucha מתעד את נתוני הסוללה כשהוא פועל."
+          }
         }
       }
     },
@@ -11965,6 +13207,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Normální"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عادية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רגיל"
           }
         }
       }
@@ -12084,6 +13338,18 @@
             "state" : "translated",
             "value" : "Zatím není zaznamenán dostatek dní."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يُسجَّل عدد كافٍ من الأيام بعد."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עדיין לא תועדו מספיק ימים."
+          }
         }
       }
     },
@@ -12202,6 +13468,18 @@
             "state" : "translated",
             "value" : "Nabíjecí limit teď nic nezajišťuje, takže se tento Mac nabíjí stejně jako před instalací aplikace Kombucha. Když pomocný program znovu nainstalujete, limit začne opět platit."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا شيء يطبّق حد الشحن، لذا يُشحن هذا الـ Mac كما كان يُشحن قبل Kombucha. ستؤدي إعادة تثبيت الأداة المساعدة إلى إعادة الحد."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שום דבר אינו שומר על מגבלת הטעינה, ולכן ה-Mac הזה נטען כפי שנטען לפני התקנת Kombucha. התקנה מחדש של רכיב העזר תחזיר את המגבלה."
+          }
         }
       }
     },
@@ -12319,6 +13597,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nic nespotřebovává znatelné množství energie."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا شيء يستهلك قدرًا ملحوظًا من الطاقة."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שום דבר אינו צורך חשמל במידה ניכרת."
           }
         }
       }
@@ -12678,6 +13968,72 @@
               }
             }
           }
+        },
+        "ar" : {
+          "variations" : {
+            "plural" : {
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "لم يُسجَّل شيء في آخر %lld يوم"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "لم يُسجَّل شيء في آخر يوم"
+                }
+              },
+              "two" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "لم يُسجَّل شيء في آخر يومين"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "لم يُسجَّل شيء في آخر %lld أيام"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "لم يُسجَّل شيء في آخر %lld يومًا"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "لم يُسجَّل شيء في آخر %lld يوم"
+                }
+              }
+            }
+          }
+        },
+        "he" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "לא תועד דבר ביום האחרון"
+                }
+              },
+              "two" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "לא תועד דבר ביומיים האחרונים"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "לא תועד דבר ב-%lld הימים האחרונים"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -12795,6 +14151,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Oznámení"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإشعارات"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עדכונים"
           }
         }
       }
@@ -12914,6 +14282,18 @@
             "state" : "translated",
             "value" : "Oznámení aplikace Kombucha jsou vypnutá v Nastavení systému."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم إيقاف إشعارات Kombucha في إعدادات النظام."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "העדכונים של Kombucha כבויים ב״הגדרות המערכת״."
+          }
         }
       }
     },
@@ -13031,6 +14411,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Na baterii"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "على طاقة البطارية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פועל על סוללה"
           }
         }
       }
@@ -13150,6 +14542,18 @@
             "state" : "translated",
             "value" : "Na baterii: ochrana se obnoví po připojení adaptéru"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "على طاقة البطارية: تُستأنف الحماية عند توصيل محوّل الطاقة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פועל על סוללה: ההגנה תתחדש בחיבור ספק הכוח"
+          }
         }
       }
     },
@@ -13267,6 +14671,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Jednorázové plné nabití. Při 100 %% nebo hned po odpojení adaptéru se Kombucha vrátí k vašemu rozsahu %1$lld–%2$lld %%."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شحن كامل لمرة واحدة. يعود Kombucha إلى النطاق الذي حددته (⁦%1$lld‎–‎%2$lld%%⁩) عند بلوغ 100%% أو بمجرد فصل محوّل الطاقة."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טעינה מלאה חד-פעמית. ב-100%%, או מיד עם ניתוק ספק הכוח, Kombucha יחזור לטווח שלך: ⁦%1$lld–%2$lld%%⁩."
           }
         }
       }
@@ -13386,6 +14802,18 @@
             "state" : "translated",
             "value" : "Otevřít položky přihlášení"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح عناصر الدخول"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פתיחת פריטי ההתחברות"
+          }
         }
       }
     },
@@ -13503,6 +14931,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Otevřít nastavení oznámení"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح إعدادات الإشعارات"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פתיחת הגדרות העדכונים"
           }
         }
       }
@@ -13622,6 +15062,18 @@
             "state" : "translated",
             "value" : "Novou verzi si stáhnete na stránce vydání."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح صفحة الإصدار لتنزيله."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "יש לפתוח את עמוד הגירסה כדי להוריד אותה."
+          }
         }
       }
     },
@@ -13739,6 +15191,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Max. %@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الذروة %@"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שיא %@"
           }
         }
       }
@@ -13858,6 +15322,18 @@
             "state" : "translated",
             "value" : "Pokud chcete baterii nabít na 100 %, připojte adaptér."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "وصّل محوّل الطاقة للشحن إلى 100%."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "יש לחבר את ספק הכוח כדי לטעון ל-100%."
+          }
         }
       }
     },
@@ -13975,6 +15451,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Výkon"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الطاقة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הספק חשמלי"
           }
         }
       }
@@ -14094,6 +15582,18 @@
             "state" : "translated",
             "value" : "Chráněno"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "محمية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מוגנת"
+          }
         }
       }
     },
@@ -14211,6 +15711,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Chráněno: klid baterie %1$lld %% – %2$lld %%"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "محمية: راحة البطارية ⁦%1$lld%%‎ – ‎%2$lld%%⁩"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מוגנת: הסוללה במנוחה בטווח ⁦%1$lld%% – %2$lld%%⁩"
           }
         }
       }
@@ -14330,6 +15842,18 @@
             "state" : "translated",
             "value" : "Ochrana vypnutá"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحماية متوقفة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ההגנה כבויה"
+          }
         }
       }
     },
@@ -14447,6 +15971,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ochrana vypnutá: nabíjení na 100 %"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحماية متوقفة: يجري الشحن إلى 100%"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ההגנה כבויה: טעינה ל-100%"
           }
         }
       }
@@ -14566,6 +16102,18 @@
             "state" : "translated",
             "value" : "Ukončit aplikaci Kombucha"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إنهاء Kombucha"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סיום Kombucha"
+          }
         }
       }
     },
@@ -14683,6 +16231,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kombucha nebude hádat, kterému stavu to odpovídá, a nebude tvrdit, že je baterie chráněná. Co má macOS zaznamenáno, zjistíte v části „Aktivace položek a rozšíření při přihlášení“."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بدلًا من تخمين الحالة التي يشبهها هذا الوضع، لن يدّعي Kombucha أن بطاريتك محمية. يعرض قسم \"عناصر الدخول والملحقات\" ما هو مسجَّل لدى macOS."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "במקום לנחש לאיזה מצב זה דומה, Kombucha לא יצהיר שהסוללה שלך מוגנת. תחת ״פריטי התחברות והרחבות״ ניתן לראות מה רשום ב-macOS."
           }
         }
       }
@@ -14802,6 +16362,18 @@
             "state" : "translated",
             "value" : "Načítání…"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جارٍ القراءة…"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מתבצעת קריאה…"
+          }
         }
       }
     },
@@ -14919,6 +16491,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Přeinstalovat pomocný program"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة تثبيت الأداة المساعدة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התקנה מחדש של רכיב העזר"
           }
         }
       }
@@ -15038,6 +16622,18 @@
             "state" : "translated",
             "value" : "Odebrat pomocný program"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إزالة الأداة المساعدة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסרת רכיב העזר"
+          }
         }
       }
     },
@@ -15155,6 +16751,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Odebráním pomocného programu se řízení nabíjení vrátí systému macOS. Nabíjecí limit přestane platit, dokud program znovu nenainstalujete."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند إزالة الأداة المساعدة، يعود التحكم بالشحن إلى macOS، ويتوقف تطبيق حد الشحن إلى أن تُثبَّت من جديد."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסרת רכיב העזר מחזירה את השליטה בטעינה ל-macOS. מגבלת הטעינה לא תפעל עד להתקנתו מחדש."
           }
         }
       }
@@ -15274,6 +16882,18 @@
             "state" : "translated",
             "value" : "Nahlásit problém"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإبلاغ عن مشكلة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "דיווח על בעיה"
+          }
         }
       }
     },
@@ -15391,6 +17011,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Restartovat aplikaci Kombucha"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة تشغيل Kombucha"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הפעלה מחדש של Kombucha"
           }
         }
       }
@@ -15510,6 +17142,18 @@
             "state" : "translated",
             "value" : "Obnovit nabíjení při"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استئناف الشحن عند"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רמת חידוש הטעינה"
+          }
         }
       }
     },
@@ -15627,6 +17271,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mac běží na baterii. Ochrana se obnoví, jakmile znovu připojíte adaptér."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يعمل الـ Mac على طاقة البطارية. تُستأنف الحماية عند توصيل محوّل الطاقة من جديد."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ה-Mac פועל על סוללה. ההגנה תתחדש לאחר חיבור מחדש של ספק הכוח."
           }
         }
       }
@@ -15746,6 +17402,18 @@
             "state" : "translated",
             "value" : "Běží – nabíjecí limit se dodržuje"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قيد التشغيل: يجري تطبيق حد الشحن"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פועל — מגבלת הטעינה נשמרת"
+          }
         }
       }
     },
@@ -15863,6 +17531,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Doporučujeme servis"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يوصى بالخدمة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מומלץ לפנות לתיקון"
           }
         }
       }
@@ -15982,6 +17662,18 @@
             "state" : "translated",
             "value" : "Nastavit ochranu baterie"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعيين حماية البطارية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הגדרת ההגנה על הסוללה"
+          }
         }
       }
     },
@@ -16099,6 +17791,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nastavit nabíjecí limit"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعيين حد الشحن"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הגדרת מגבלת הטעינה"
           }
         }
       }
@@ -16218,6 +17922,18 @@
             "state" : "translated",
             "value" : "Nastavení…"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإعدادات…"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הגדרות…"
+          }
         }
       }
     },
@@ -16335,6 +18051,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zobrazit uvítací okno"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار نافذة الترحيب"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הצגת החלון ״ברוכים הבאים״"
           }
         }
       }
@@ -16454,6 +18182,18 @@
             "state" : "translated",
             "value" : "Zobrazit procenta v řádku nabídek"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار النسبة المئوية في شريط القائمة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הצגת אחוזים בשורת התפריטים"
+          }
         }
       }
     },
@@ -16571,6 +18311,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zobrazit zbývající čas v řádku nabídek"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار الوقت المتبقي في شريط القائمة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הצגת הזמן שנותר בשורת התפריטים"
           }
         }
       }
@@ -16690,6 +18442,18 @@
             "state" : "translated",
             "value" : "Zobrazit teplotu v řádku nabídek"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار درجة الحرارة في شريط القائمة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הצגת הטמפרטורה בשורת התפריטים"
+          }
         }
       }
     },
@@ -16807,6 +18571,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zdrojový kód"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الكود المصدري"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קוד מקור"
           }
         }
       }
@@ -16926,6 +18702,18 @@
             "state" : "translated",
             "value" : "Spustit plné nabití"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بدء الشحن الكامل"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התחלת טעינה מלאה"
+          }
         }
       }
     },
@@ -17043,6 +18831,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Znovu spustit pomocný program"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة تشغيل الأداة المساعدة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הפעלה מחדש של רכיב העזר"
           }
         }
       }
@@ -17162,6 +18962,18 @@
             "state" : "translated",
             "value" : "Zastavit vybíjení"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إيقاف التفريغ"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עצירת הפריקה"
+          }
         }
       }
     },
@@ -17279,6 +19091,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zastavit plné nabití"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إيقاف الشحن الكامل"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עצירת הטעינה המלאה"
           }
         }
       }
@@ -17398,6 +19222,18 @@
             "state" : "translated",
             "value" : "Zastavit nabíjení při"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إيقاف الشحن عند"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רמת עצירת הטעינה"
+          }
         }
       }
     },
@@ -17515,6 +19351,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zastavit plné nabití"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إيقاف الشحن الكامل"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עצירת הטעינה המלאה"
           }
         }
       }
@@ -17634,6 +19482,18 @@
             "state" : "translated",
             "value" : "Systém"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "النظام"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מערכת"
+          }
         }
       }
     },
@@ -17751,6 +19611,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Systémová předvolba"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعداد النظام الافتراضي"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ברירת המחדל של המערכת"
           }
         }
       }
@@ -17870,6 +19742,18 @@
             "state" : "translated",
             "value" : "Teplota"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "درجة الحرارة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טמפרטורה"
+          }
         }
       }
     },
@@ -17987,6 +19871,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Požadavek se k řízení nabíjení nedostal, takže se nic nezměnilo."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يصل ذلك إلى وحدة التحكم بالشحن، لذا لم يتغير أي شيء."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הבקשה לא הגיעה לבקר הטעינה, ולכן לא בוצע כל שינוי."
           }
         }
       }
@@ -18106,6 +20002,18 @@
             "state" : "translated",
             "value" : "SMC je k dispozici, ale neodpovídá, takže nabíjecí limit nelze bezpečně dodržovat."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "وحدة SMC موجودة لكنها لا تستجيب، لذا لا يمكن إيقاف الشحن عند الحد بأمان."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ה-SMC קיים אך אינו מגיב, ולכן לא ניתן להגביל את הטעינה באופן בטוח."
+          }
         }
       }
     },
@@ -18223,6 +20131,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Adaptér nestačí, zbytek proto dodává baterie."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يكفي محوّل الطاقة وحده، لذا تغطي البطارية الفرق."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ספק הכוח אינו מספיק, ולכן הסוללה משלימה את החסר."
           }
         }
       }
@@ -18342,6 +20262,18 @@
             "state" : "translated",
             "value" : "Adaptér zůstane připojený, ale bude vypnutý, dokud baterie neklesne na %lld %%. Kombucha ho pak znovu zapne; udělá to také před uspáním Macu nebo při ukončení aplikace."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يبقى محوّل الطاقة موصولًا لكن يتم إيقاف تشغيله إلى أن تصل البطارية إلى %lld%%. ويعيد Kombucha تشغيله عندئذٍ، أو قبل دخول الـ Mac في وضع الإسبات، أو عند إنهاء التطبيق."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ספק הכוח נשאר מחובר אך מושבת עד שהסוללה תגיע ל-%lld%%. אז Kombucha יפעיל אותו שוב, וכך גם לפני שה-Mac עובר למצב שינה או בעת סיום היישום."
+          }
         }
       }
     },
@@ -18459,6 +20391,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Baterie má už 5 minut teplotu %@ nebo vyšší."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بقيت درجة حرارة البطارية عند %@ أو أعلى لمدة 5 دقائق."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טמפרטורת הסוללה הייתה %@ או יותר במשך 5 דקות."
           }
         }
       }
@@ -18578,6 +20522,18 @@
             "state" : "translated",
             "value" : "Baterie má %1$lld °C nebo více, takže Kombucha nabíjení pozastavila. Nabíjení bude pokračovat při %2$lld °C nebo méně."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بلغت درجة حرارة البطارية ⁦%1$lld°C⁩ أو أكثر، لذا أوقف Kombucha الشحن مؤقتًا. ويُستأنف الشحن عند ⁦%2$lld°C⁩ أو أقل."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טמפרטורת הסוללה היא %1$lld°C או יותר, ולכן Kombucha משהה את הטעינה. הטעינה תתחדש ב-%2$lld°C או פחות."
+          }
         }
       }
     },
@@ -18695,6 +20651,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Baterie se stále nabíjí nad váš limit %lld %%."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا تزال البطارية تُشحن فوق الحد الذي حددته (%lld%%)."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסוללה עדיין נטענת מעבר למגבלה של %lld%% שהגדרת."
           }
         }
       }
@@ -18814,6 +20782,18 @@
             "state" : "translated",
             "value" : "Pomocný program je nainstalovaný, ale macOS ho nespustí, dokud ho nepovolíte v části „Aktivace položek a rozšíření při přihlášení“. Kombucha to za vás udělat nemůže."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم تثبيت الأداة المساعدة، لكن macOS لن يشغّلها حتى تسمح بها ضمن \"عناصر الدخول والملحقات\". لا يمكن لـ Kombucha منح هذا الإذن نيابةً عنك."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רכיב העזר מותקן, אך מערכת macOS לא תפעיל אותו לפני שיינתן לו אישור תחת ״פריטי התחברות והרחבות״. היישום Kombucha אינו יכול לאשר זאת במקומך."
+          }
         }
       }
     },
@@ -18931,6 +20911,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pomocný program přestal odpovídat"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "توقفت الأداة المساعدة عن الاستجابة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רכיב העזר הפסיק להגיב"
           }
         }
       }
@@ -19050,6 +21042,18 @@
             "state" : "translated",
             "value" : "Pomocný program byl odebrán"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمت إزالة الأداة المساعدة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רכיב העזר הוסר"
+          }
         }
       }
     },
@@ -19167,6 +21171,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tento Mac nemá baterii, kterou by bylo možné chránit."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد في هذا الـ Mac بطارية لحمايتها."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ב-Mac הזה אין סוללה שאפשר להגן עליה."
           }
         }
       }
@@ -19286,6 +21302,18 @@
             "state" : "translated",
             "value" : "Tento Mac není podporován"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هذا الـ Mac غير مدعوم"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ה-Mac הזה אינו נתמך"
+          }
         }
       }
     },
@@ -19403,6 +21431,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tento Mac neposkytl údaje o baterii."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يوفّر هذا الـ Mac أي قراءة للبطارية."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לא התקבלו נתוני סוללה מה-Mac הזה."
           }
         }
       }
@@ -19522,6 +21562,18 @@
             "state" : "translated",
             "value" : "Tento Mac neposkytuje službu SMC – virtuální počítač nemá baterii, kterou by bylo možné chránit."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يوفّر هذا الـ Mac خدمة SMC؛ فالجهاز الظاهري ليست فيه بطارية لحمايتها."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ה-Mac הזה אינו מספק שירות SMC — למחשב וירטואלי אין סוללה שאפשר להגן עליה."
+          }
         }
       }
     },
@@ -19639,6 +21691,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tento Mac nebo tato verze macOS nemá klíč pro blokování nabíjení, takže nabíjení nelze zastavit na nastavené hranici."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يتوفر مفتاح منع الشحن على هذا الـ Mac أو في إصدار macOS هذا، لذا لا يمكن إيقاف الشحن عند حد معيّن."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ב-Mac הזה או בגירסת macOS הזו אין מפתח לחסימת טעינה, ולכן לא ניתן לעצור את הטעינה ברמה מוגדרת."
           }
         }
       }
@@ -19758,6 +21822,18 @@
             "state" : "translated",
             "value" : "Období"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الفترة الزمنية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טווח זמן"
+          }
         }
       }
     },
@@ -19875,6 +21951,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Baterie se dobíjí na %lld %%, potom Mac znovu poběží přímo z adaptéru."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجري استكمال شحن البطارية إلى %lld%%، وبعدها سيعود الـ Mac إلى العمل مباشرةً من محوّل الطاقة."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הסוללה נטענת שוב עד ל-%lld%%, ולאחר מכן ה-Mac יחזור לפעול ישירות מספק הכוח."
           }
         }
       }
@@ -19994,6 +22082,18 @@
             "state" : "translated",
             "value" : "Když stejný nabíjecí limit zapisují dvě aplikace, nic mezi nimi nerozhoduje – platí poslední zápis a žádná z nich vám neřekne, která ho provedla. Kombucha se řízení nabíjení vzdala a nebude do něj zasahovat, dokud běží aplikace %@. Až ji ukončíte, ovládací prvky se vrátí bez restartu."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عندما يكتب تطبيقان حد الشحن نفسه، لا توجد جهة تفصل بينهما: يسري ما كُتب أخيرًا، ولا يستطيع أي منهما إخبارك بمن كتبه. لذلك تخلى Kombucha عن التحكم بالشحن ولن يتدخل فيه ما دام %@ قيد التشغيل. قم بإنهاء ذلك التطبيق لتعود عناصر التحكم دون إعادة تشغيل."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כששני יישומים מגדירים את אותה מגבלת טעינה, אין מי שיכריע ביניהם — ההגדרה האחרונה קובעת, ואף אחד מהם אינו יכול לומר לך של מי היא. היישום Kombucha שחרר את השליטה בטעינה ולא ייגע בה כל עוד %@ פועל. לאחר סיום היישום האחר הפקדים יחזרו, ללא צורך בהפעלה מחדש."
+          }
         }
       }
     },
@@ -20111,6 +22211,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aktualizace"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التحديثات"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עדכוני תוכנה"
           }
         }
       }
@@ -20230,6 +22342,18 @@
             "state" : "translated",
             "value" : "Nejvyšší spotřeba energie"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الأكثر استهلاكًا للطاقة"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "צריכת החשמל הגבוהה ביותר"
+          }
         }
       }
     },
@@ -20347,6 +22471,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Verze %@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإصدار %@"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "גירסה %@"
           }
         }
       }
@@ -20466,6 +22602,18 @@
             "state" : "translated",
             "value" : "Zobrazit vydání"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض الإصدار"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הצגת הגירסה"
+          }
         }
       }
     },
@@ -20583,6 +22731,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Napětí"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الجهد الكهربائي"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מתח"
           }
         }
       }
@@ -20702,6 +22862,18 @@
             "state" : "translated",
             "value" : "Vítá vás Kombucha"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحبًا بك في Kombucha"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ברוכים הבאים אל Kombucha"
+          }
         }
       }
     },
@@ -20819,6 +22991,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Po dokončení plného nabití"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند انتهاء الشحن الكامل"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כאשר טעינה מלאה מסתיימת"
           }
         }
       }
@@ -20938,6 +23122,18 @@
             "state" : "translated",
             "value" : "Při zastavení nebo obnovení ochrany"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند توقف حماية البطارية أو استئنافها"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כאשר ההגנה נפסקת או מתחדשת"
+          }
         }
       }
     },
@@ -21055,6 +23251,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Když baterie vyžaduje pozornost"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عندما تتطلب البطارية انتباهك"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כאשר הסוללה דורשת תשומת לב"
           }
         }
       }
@@ -21174,6 +23382,18 @@
             "state" : "translated",
             "value" : "Mac běží přímo z adaptéru – s nabíjením je vše v pořádku. Baterie zůstane v klidu, dokud nedosáhne %lld %%."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يعمل الـ Mac مباشرةً من محوّل الطاقة، ولا يوجد أي خلل في الشحن. ترتاح البطارية إلى أن تصل إلى %lld%%."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ה-Mac פועל ישירות מספק הכוח — המטען תקין. הסוללה במנוחה עד שתגיע ל-%lld%%."
+          }
         }
       }
     },
@@ -21291,6 +23511,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "macOS vrátil odpověď, kterou tato verze aplikace nezná"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أرسل macOS ردًا لا يعرفه هذا الإصدار"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התקבלה מ-macOS תשובה שאינה מוכרת לגירסה זו"
           }
         }
       }
@@ -21410,6 +23642,18 @@
             "state" : "translated",
             "value" : "macOS pomocný program nenainstaloval, takže nabíjecí limit nic nezajišťuje."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يثبّت macOS الأداة المساعدة، لذا لا شيء يطبّق حد الشحن."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רכיב העזר לא הותקן על-ידי macOS, ולכן שום דבר אינו שומר על מגבלת הטעינה."
+          }
         }
       }
     },
@@ -21527,6 +23771,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "macOS pomocný program neodebral, takže je stále nainstalovaný a běží."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يُزِل macOS الأداة المساعدة، لذا فهي لا تزال مثبَّتة وقيد التشغيل."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רכיב העזר לא הוסר על-ידי macOS, ולכן הוא עדיין מותקן ופועל."
           }
         }
       }
@@ -21646,6 +23902,18 @@
             "state" : "translated",
             "value" : "macOS čeká na vaše schválení"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ينتظر macOS موافقتك"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מערכת macOS ממתינה לאישור שלך"
+          }
         }
       }
     },
@@ -21763,6 +24031,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Podle macOS je pomocný program nainstalovaný a povolený, ale nic neodpovídá – nabíjecí limit se tedy nedodržuje. Kombucha se už pokusila program znovu spustit; tímto to zkusíte ještě jednou."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يفيد macOS بأن الأداة المساعدة مثبَّتة ومسموح بها، لكنها لا تستجيب، لذا لا يجري تطبيق حد الشحن. سبق أن حاول Kombucha إعادة تشغيلها، وسيؤدي هذا الخيار إلى المحاولة مرة أخرى."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לפי macOS, רכיב העזר מותקן ומאושר, אך אין ממנו תגובה — ולכן מגבלת הטעינה אינה נשמרת. היישום Kombucha כבר ניסה להפעיל אותו מחדש; פעולה זו תנסה פעם נוספת."
           }
         }
       }
@@ -21882,6 +24162,18 @@
             "state" : "translated",
             "value" : "macOS nepotvrdí aplikaci Kombucha jako položku přihlášení, dokud je v části „Aktivace položek a rozšíření při přihlášení“ vypnuté něco, co k ní patří. Znovu to tam můžete zapnout jen vy."
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لن يؤكد macOS أن Kombucha عنصر دخول ما دام أحد العناصر التابعة له متوقفًا ضمن \"عناصر الدخول والملحقات\". أنت وحدك من يمكنه إعادة تشغيله هناك."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מערכת macOS לא תאשר את Kombucha כפריט התחברות כל עוד רכיב כלשהו שלו כבוי תחת ״פריטי התחברות והרחבות״. רק לך יש אפשרות להפעיל אותו שם מחדש."
+          }
         }
       }
     },
@@ -21996,6 +24288,18 @@
           }
         },
         "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—"
+          }
+        },
+        "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "—"
@@ -22118,6 +24422,18 @@
             "state" : "translated",
             "value" : "Kapacita při plném nabití"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قدرة الشحن الكامل"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קיבולת בטעינה מלאה"
+          }
         }
       }
     },
@@ -22236,6 +24552,18 @@
             "state" : "translated",
             "value" : "Návrhová kapacita"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "القدرة التصميمية"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "קיבולת מתוכננת"
+          }
         }
       }
     },
@@ -22350,6 +24678,18 @@
           }
         },
         "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ mAh"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ mAh"
+          }
+        },
+        "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ mAh"
@@ -22472,6 +24812,18 @@
             "state" : "translated",
             "value" : "%1$@ mAh · %2$@ Wh"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ mAh · %2$@ Wh"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ mAh · %2$@ Wh"
+          }
         }
       }
     },
@@ -22589,6 +24941,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Web"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "موقع الويب"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אתר"
           }
         }
       }
@@ -22708,6 +25072,18 @@
             "state" : "translated",
             "value" : "Datum výroby"
           }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تاريخ التصنيع"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תאריך ייצור"
+          }
         }
       }
     },
@@ -22822,6 +25198,18 @@
           }
         },
         "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$@"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$@"
+          }
+        },
+        "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@ · %2$@"

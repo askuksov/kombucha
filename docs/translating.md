@@ -24,8 +24,8 @@ order, number them: English `%@ of %@` can become `%2$@ von %1$@`. A literal per
 ## 3. Plurals
 
 A string with a count uses the catalog's "Vary by Plural". Give every plural category your language needs (German,
-Dutch and Turkish have `one` and `other`; French, Spanish, Italian and Portuguese also have `many`; Ukrainian and
-Polish have `few` and `many`; Chinese, Japanese and Korean have only `other`). The catalog test fails if one form is
+Dutch, Danish, Swedish, Norwegian, Finnish and Turkish have `one` and `other`; French, Spanish, Italian and Portuguese
+also have `many`; Ukrainian, Polish and Czech have `few` and `many`; Chinese, Japanese and Korean have only `other`). The catalog test fails if one form is
 empty.
 
 ## 4. What not to translate

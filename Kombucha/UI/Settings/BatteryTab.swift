@@ -30,6 +30,9 @@ struct BatteryTab: View {
                     }
                     LabeledContent(Copy.conditionLabel, value: Copy.condition(health.condition))
                     LabeledContent(Copy.temperatureLabel, value: Copy.temperature(health.temperatureCelsius))
+                    if let lifetime = health.lifetimeTemperature {
+                        LabeledContent(Copy.lifetimeTemperatureLabel, value: Copy.lifetimeTemperature(lifetime))
+                    }
                     LabeledContent(Copy.voltageLabel, value: Copy.voltage(health.voltageVolts))
                 }
             } header: {

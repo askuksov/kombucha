@@ -9,7 +9,10 @@ private func values(cycleCount: Int? = 142,
                     temperature: Int? = 3012,
                     voltage: Int? = 12634,
                     cellCount: Int? = 3,
-                    manufactureDate: Int? = nil) -> BatteryRegistryValues {
+                    manufactureDate: Int? = nil,
+                    lifetimeMinimumTemperature: Int? = nil,
+                    lifetimeMaximumTemperature: Int? = nil,
+                    lifetimeAverageTemperature: Int? = nil) -> BatteryRegistryValues {
     BatteryRegistryValues(cycleCount: cycleCount,
                           designCapacity: designCapacity,
                           nominalChargeCapacity: nominalChargeCapacity,
@@ -17,7 +20,10 @@ private func values(cycleCount: Int? = 142,
                           temperature: temperature,
                           voltage: voltage,
                           cellCount: cellCount,
-                          manufactureDate: manufactureDate)
+                          manufactureDate: manufactureDate,
+                          lifetimeMinimumTemperature: lifetimeMinimumTemperature,
+                          lifetimeMaximumTemperature: lifetimeMaximumTemperature,
+                          lifetimeAverageTemperature: lifetimeAverageTemperature)
 }
 
 @Test func aCompleteReadingIsDerived() throws {
@@ -109,6 +115,25 @@ private let november28: Date = {
     for raw in [nil, 0, 0x3932_3131_3433] as [Int?] {
         let health = try #require(BatteryHealth.derive(values(manufactureDate: raw), today: november28, timeZone: kyiv))
         #expect(health.manufactureDate == nil)
+        #expect(health.cycleCount == 142)
+    }
+}
+
+@Test func theLifetimeTemperatureIsDecoded() throws {
+    let health = try #require(BatteryHealth.derive(values(lifetimeMinimumTemperature: 7,
+                                                          lifetimeMaximumTemperature: 43,
+                                                          lifetimeAverageTemperature: 248)))
+    #expect(health.lifetimeTemperature
+            == BatteryLifetimeTemperature(minimumCelsius: 7, maximumCelsius: 43, averageCelsius: 24.8))
+}
+
+@Test func badCountersLeaveTheRestOfTheHealth() throws {
+    // Missing, and a minimum above the maximum.
+    for (minimum, maximum, average) in [(nil, nil, nil), (43, 7, 248)] as [(Int?, Int?, Int?)] {
+        let health = try #require(BatteryHealth.derive(values(lifetimeMinimumTemperature: minimum,
+                                                              lifetimeMaximumTemperature: maximum,
+                                                              lifetimeAverageTemperature: average)))
+        #expect(health.lifetimeTemperature == nil)
         #expect(health.cycleCount == 142)
     }
 }

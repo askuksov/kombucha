@@ -63,3 +63,13 @@ import Testing
     #expect(BatteryHealthReader.values(from: ["BatteryData": ["ManufactureDate": 52992131740467]]).manufactureDate
             == 52992131740467)
 }
+
+@Test func theLifetimeCountersAreReadFromLifetimeData() {
+    let counters: [String: Any] = ["MinimumTemperature": 7, "MaximumTemperature": 43, "AverageTemperature": 248]
+    let read = BatteryHealthReader.values(from: ["BatteryData": ["LifetimeData": counters]])
+    #expect(read.lifetimeMinimumTemperature == 7)
+    #expect(read.lifetimeMaximumTemperature == 43)
+    #expect(read.lifetimeAverageTemperature == 248)
+    #expect(BatteryHealthReader.values(from: ["BatteryData": counters]).lifetimeMinimumTemperature == nil)
+    #expect(BatteryHealthReader.values(from: [:]).lifetimeAverageTemperature == nil)
+}

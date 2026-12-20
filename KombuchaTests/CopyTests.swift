@@ -195,6 +195,28 @@ private func manufactured(_ year: Int, _ month: Int, _ day: Int, now: Date = kyi
     }
 }
 
+@Test func theLifetimeRowReadsRangeAndAverage() {
+    func row(_ minimum: Int, _ maximum: Int, _ average: Double, locale: String = "en_US") -> String {
+        Copy.lifetimeTemperature(BatteryLifetimeTemperature(minimumCelsius: minimum, maximumCelsius: maximum,
+                                                            averageCelsius: average),
+                                 locale: Locale(identifier: locale))
+    }
+    #expect(row(7, 43, 24.8) == "7 to 43 °C · average 24.8 °C")
+    #expect(row(-5, 43, 25.0) == "-5 to 43 °C · average 25.0 °C")
+    #expect(row(7, 43, 24.8, locale: "de_DE").contains("24,8"))
+}
+
+@Test func everyLifetimeStringIsInTheCatalog() throws {
+    #expect(Copy.lifetimeTemperatureLabel == "Lifetime Temperature")
+    let url = URL(filePath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
+        .appending(path: "Kombucha/Resources/Localizable.xcstrings")
+    let catalog = try JSONSerialization.jsonObject(with: Data(contentsOf: url)) as? [String: Any]
+    let strings = try #require(catalog?["strings"] as? [String: Any])
+    for key in ["Lifetime Temperature", "%@ to %@ °C · average %@ °C"] {
+        #expect(strings[key] != nil, "missing from the catalog: \(key)")
+    }
+}
+
 @Test func theVersionLineNamesTheVersionOnly() {
     #expect(Copy.version("1.0.0") == "Version 1.0.0")
 }

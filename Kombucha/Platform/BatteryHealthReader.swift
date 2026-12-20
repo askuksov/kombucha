@@ -1,7 +1,7 @@
 import IOKit
 import KombuchaCore
 
-/// Battery health from the top level of the `AppleSmartBattery` registry node.
+/// Battery health from the `AppleSmartBattery` registry node.
 enum BatteryHealthReader {
     static func read() -> BatteryHealth? {
         properties().flatMap { BatteryHealth.derive(values(from: $0)) }
@@ -29,14 +29,24 @@ enum BatteryHealthReader {
     }
 
     static func values(from properties: [String: Any]) -> BatteryRegistryValues {
-        BatteryRegistryValues(cycleCount: properties["CycleCount"] as? Int,
-                              designCapacity: properties["DesignCapacity"] as? Int,
-                              nominalChargeCapacity: properties["NominalChargeCapacity"] as? Int,
-                              permanentFailureStatus: properties["PermanentFailureStatus"] as? Int,
-                              temperature: properties["Temperature"] as? Int,
-                              voltage: properties["Voltage"] as? Int,
-                              cellCount: cellCount(from: properties),
-                              manufactureDate: manufactureDate(from: properties))
+        let lifetime = lifetimeData(from: properties)
+        return BatteryRegistryValues(cycleCount: properties["CycleCount"] as? Int,
+                                     designCapacity: properties["DesignCapacity"] as? Int,
+                                     nominalChargeCapacity: properties["NominalChargeCapacity"] as? Int,
+                                     permanentFailureStatus: properties["PermanentFailureStatus"] as? Int,
+                                     temperature: properties["Temperature"] as? Int,
+                                     voltage: properties["Voltage"] as? Int,
+                                     cellCount: cellCount(from: properties),
+                                     manufactureDate: manufactureDate(from: properties),
+                                     lifetimeMinimumTemperature: lifetime["MinimumTemperature"] as? Int,
+                                     lifetimeMaximumTemperature: lifetime["MaximumTemperature"] as? Int,
+                                     lifetimeAverageTemperature: lifetime["AverageTemperature"] as? Int)
+    }
+
+    /// The counters the battery keeps over its whole life; empty when the registry has none.
+    private static func lifetimeData(from properties: [String: Any]) -> [String: Any] {
+        let data = properties["BatteryData"] as? [String: Any]
+        return data?["LifetimeData"] as? [String: Any] ?? [:]
     }
 
     /// The raw `BatteryData` → `ManufactureDate`; the top-level key of the same name is not used.

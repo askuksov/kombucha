@@ -229,6 +229,7 @@ enum Copy {
     static var manufacturedLabel: String { String(localized: "Manufactured") }
     static var conditionLabel: String { String(localized: "Condition") }
     static var temperatureLabel: String { String(localized: "Temperature") }
+    static var lifetimeTemperatureLabel: String { String(localized: "Lifetime Temperature") }
     static var voltageLabel: String { String(localized: "Voltage") }
     static var reading: String { String(localized: "Reading…") }
     static var unavailable: String { String(localized: "This Mac published no battery reading.") }
@@ -290,6 +291,14 @@ enum Copy {
     static func temperature(_ celsius: Double, locale: Locale = .current) -> String {
         let value = celsius.formatted(.number.precision(.fractionLength(1)).locale(locale))
         return String(localized: "\(value) °C")
+    }
+
+    /// Lowest and highest in whole degrees, the average with one decimal, as the battery keeps them.
+    static func lifetimeTemperature(_ value: BatteryLifetimeTemperature, locale: Locale = .current) -> String {
+        let minimum = value.minimumCelsius.formatted(.number.locale(locale))
+        let maximum = value.maximumCelsius.formatted(.number.locale(locale))
+        let average = value.averageCelsius.formatted(.number.precision(.fractionLength(1)).locale(locale))
+        return String(localized: "\(minimum) to \(maximum) °C · average \(average) °C")
     }
 
     static func voltage(_ volts: Double, locale: Locale = .current) -> String {

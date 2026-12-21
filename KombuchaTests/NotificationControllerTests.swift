@@ -80,8 +80,6 @@ private func controller(centre: FakeNotificationCentre,
     clock.now = start.addingTimeInterval(NotificationDecider.interruptionGrace)
     await controller.tickNow()
     #expect(centre.posted.map(\.categoryIdentifier) == [NotificationController.writePathCategory])
-    #expect(Set(centre.categories.map(\.identifier)) == [NotificationController.writePathCategory,
-                                                         NotificationController.updateCategory])
     // A category that is not the write-path one — e.g. an external-battery-manager stop, which carries none —
     // must not open the Helper tab.
     controller.respond(toCategory: "")
@@ -148,4 +146,44 @@ private func controller(centre: FakeNotificationCentre,
     controller.respond(toCategory: NotificationController.updateCategory)
     #expect(release == 1)
     #expect(helperTab == 1)
+}
+
+@MainActor
+@Test func aDropBelowEightyCarriesTheServiceCategory() {
+    let centre = FakeNotificationCentre(authorization: .authorized)
+    let controller = controller(centre: centre, clock: Clock())
+    let below = BatteryAlert.healthDropped(from: 81, to: 79)
+    controller.post(below)
+    controller.post(.healthDropped(from: 81, to: 80))
+    controller.post(.overheating(limitCelsius: 40))
+    #expect(centre.posted.map(\.categoryIdentifier) == [NotificationController.batteryServiceCategory, "", ""])
+    #expect(centre.posted.first?.body == Copy.alertBody(below))
+}
+
+@MainActor
+@Test func clickingAServiceNotificationOpensThePageAndNothingElse() {
+    let centre = FakeNotificationCentre(authorization: .authorized)
+    var helperTab = 0
+    var release = 0
+    var service = 0
+    let controller = controller(centre: centre, clock: Clock(), onHelperTab: { helperTab += 1 })
+    controller.openUpdate = { release += 1 }
+    controller.openBatteryService = { service += 1 }
+    controller.respond(toCategory: "")
+    controller.respond(toCategory: NotificationController.writePathCategory)
+    controller.respond(toCategory: NotificationController.updateCategory)
+    #expect(service == 0)
+    controller.respond(toCategory: NotificationController.batteryServiceCategory)
+    #expect(service == 1)
+    #expect(helperTab == 1)
+    #expect(release == 1)
+}
+
+@MainActor
+@Test func theServiceCategoryIsRegistered() {
+    let centre = FakeNotificationCentre(authorization: .authorized)
+    _ = controller(centre: centre, clock: Clock())
+    #expect(Set(centre.categories.map(\.identifier)) == [NotificationController.writePathCategory,
+                                                         NotificationController.updateCategory,
+                                                         NotificationController.batteryServiceCategory])
 }

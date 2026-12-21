@@ -228,6 +228,8 @@ enum Copy {
     static var designCapacity: String { String(localized: "Design Capacity") }
     static var manufacturedLabel: String { String(localized: "Manufactured") }
     static var conditionLabel: String { String(localized: "Condition") }
+    static var batteryServiceLabel: String { String(localized: "Battery Service") }
+    static var learnMore: String { String(localized: "Learn more") }
     static var temperatureLabel: String { String(localized: "Temperature") }
     static var lifetimeTemperatureLabel: String { String(localized: "Lifetime Temperature") }
     static var voltageLabel: String { String(localized: "Voltage") }
@@ -478,6 +480,8 @@ enum Copy {
 
     static func alertBody(_ alert: BatteryAlert, locale: Locale = .current) -> String {
         switch alert {
+        case .healthDropped(let from, let to) where alert.pointsToBatteryService:
+            String(localized: "Maximum capacity is now \(to)%, down from \(from)%. Click to read about battery service.")
         case .healthDropped(let from, let to):
             String(localized: "Maximum capacity is now \(to)%, down from \(from)%.")
         case .overheating(let limit):
@@ -493,6 +497,11 @@ enum Copy {
     enum SystemSettings {
         static let loginItems = URL(string: "x-apple.systempreferences:com.apple.LoginItems-Settings.extension")!
         static let notifications = URL(string: "x-apple.systempreferences:com.apple.Notifications-Settings.extension")!
+    }
+
+    /// Apple's page on battery service; no locale in the path, so Apple serves the user's own.
+    enum AppleSupport {
+        static let batteryService = URL(string: "https://support.apple.com/108376")!
     }
 
     // MARK: Settings — About

@@ -5,6 +5,12 @@ public enum BatteryAlert: Equatable, Sendable {
     case healthDropped(from: Int, to: Int)
     case overheating(limitCelsius: Double)
     case limitNotHeld(Thresholds)
+
+    /// Only a capacity drop below Apple's service mark has somewhere to send the user.
+    public var pointsToBatteryService: Bool {
+        guard case .healthDropped(_, let to) = self else { return false }
+        return to < BatteryHealth.serviceCapacityPercent
+    }
 }
 
 /// The rules of FR-NOT-5..7. The recorder calls `observe` on every sample. Each alert fires once per event; an

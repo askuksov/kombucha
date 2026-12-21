@@ -95,6 +95,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             askForNotifications: { [model] in await model.askForNotificationsIfNeeded() },
             openURL: { NSWorkspace.shared.open($0) })
         controller.openUpdate = { [updates] in updates.openReleasePage() }
+        controller.openBatteryService = { NSWorkspace.shared.open(Copy.AppleSupport.batteryService) }
         model.attach(updates: updates)
         model.attach(languages: .current, restarter: AppRestarter())
         Task { await model.refreshNotificationAuthorization() }

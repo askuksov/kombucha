@@ -29,6 +29,11 @@ struct BatteryTab: View {
                         LabeledContent(Copy.manufacturedLabel, value: Copy.manufactured(made))
                     }
                     LabeledContent(Copy.conditionLabel, value: Copy.condition(health.condition))
+                    if health.needsService {
+                        LabeledContent(Copy.batteryServiceLabel) {
+                            Link(Copy.learnMore, destination: Copy.AppleSupport.batteryService)
+                        }
+                    }
                     LabeledContent(Copy.temperatureLabel, value: Copy.temperature(health.temperatureCelsius))
                     if let lifetime = health.lifetimeTemperature {
                         LabeledContent(Copy.lifetimeTemperatureLabel, value: Copy.lifetimeTemperature(lifetime))

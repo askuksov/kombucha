@@ -85,6 +85,14 @@ public struct BatteryHealth: Equatable, Sendable {
         self.lifetimeTemperature = lifetimeTemperature
     }
 
+    /// Below this maximum capacity Apple services the battery.
+    public static let serviceCapacityPercent = 80
+
+    /// True when the battery reports a failure or has worn below Apple's service mark.
+    public var needsService: Bool {
+        condition == .serviceRecommended || maximumCapacityPercent < Self.serviceCapacityPercent
+    }
+
     public var fullChargeEnergyWh: Int? { energyWh(fullChargeCapacityMAh) }
     public var designEnergyWh: Int? { energyWh(designCapacityMAh) }
 

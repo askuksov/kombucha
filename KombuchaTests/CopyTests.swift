@@ -339,6 +339,30 @@ private func manufactured(_ year: Int, _ month: Int, _ day: Int, now: Date = kyi
     #expect(Copy.alertBody(limit) == "The battery is still charging above your 80% limit.")
 }
 
+@Test func aDropBelowEightyAsksForAClick() {
+    #expect(Copy.alertBody(.healthDropped(from: 81, to: 79))
+            == "Maximum capacity is now 79%, down from 81%. Click to read about battery service.")
+    #expect(Copy.alertBody(.healthDropped(from: 81, to: 80)) == "Maximum capacity is now 80%, down from 81%.")
+    #expect(Copy.alertTitle(.healthDropped(from: 81, to: 79)) == "Battery capacity dropped")
+}
+
+@Test func theBatteryServiceRowReadsAsSpecified() {
+    #expect(Copy.batteryServiceLabel == "Battery Service")
+    #expect(Copy.learnMore == "Learn more")
+    #expect(Copy.AppleSupport.batteryService.absoluteString == "https://support.apple.com/108376")
+}
+
+@Test func everyBatteryServiceStringIsInTheCatalog() throws {
+    let url = URL(filePath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
+        .appending(path: "Kombucha/Resources/Localizable.xcstrings")
+    let catalog = try JSONSerialization.jsonObject(with: Data(contentsOf: url)) as? [String: Any]
+    let strings = try #require(catalog?["strings"] as? [String: Any])
+    for key in ["Battery Service", "Learn more",
+                "Maximum capacity is now %lld%%, down from %lld%%. Click to read about battery service."] {
+        #expect(strings[key] != nil, "missing from the catalog: \(key)")
+    }
+}
+
 @Test func timesUseTheHouseFormat() {
     let utc = TimeZone(identifier: "UTC")!
     let moment = Date(timeIntervalSince1970: 1_800_000_000)

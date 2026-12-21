@@ -10,6 +10,7 @@ import UserNotifications
 final class NotificationController: NSObject, ChargeObserving, BatteryAlertPosting, @preconcurrency UNUserNotificationCenterDelegate {
     static let writePathCategory = "dev.kuksov.kombucha.notification.writePath"
     static let updateCategory = "dev.kuksov.kombucha.notification.update"
+    static let batteryServiceCategory = "dev.kuksov.kombucha.notification.batteryService"
 
     private enum Event {
         case pass(ChargeSnapshot, FullChargeEnding?)
@@ -35,6 +36,9 @@ final class NotificationController: NSObject, ChargeObserving, BatteryAlertPosti
     /// Set by the app: opens the release page of the newest known version. The click carries no payload.
     var openUpdate: @MainActor () -> Void = {}
 
+    /// Set by the app: opens Apple's battery service page.
+    var openBatteryService: @MainActor () -> Void = {}
+
     init(centre: any NotificationCentering,
          ui: any UISettingsStoring,
          now: @escaping @Sendable () -> Date = { Date() },
@@ -51,6 +55,10 @@ final class NotificationController: NSObject, ChargeObserving, BatteryAlertPosti
                                                             intentIdentifiers: [],
                                                             options: []),
                                      UNNotificationCategory(identifier: Self.updateCategory,
+                                                            actions: [],
+                                                            intentIdentifiers: [],
+                                                            options: []),
+                                     UNNotificationCategory(identifier: Self.batteryServiceCategory,
                                                             actions: [],
                                                             intentIdentifiers: [],
                                                             options: [])])
@@ -83,20 +91,25 @@ final class NotificationController: NSObject, ChargeObserving, BatteryAlertPosti
         await settled()
     }
 
-    /// The comparison FR-NOT-4 asks for, plus the update category. The delegate method is a two-line adapter over this.
+    /// Routes a click by category: write path, update, battery service. The delegate method is a thin adapter over this.
     func respond(toCategory identifier: String) {
         if identifier == Self.writePathCategory {
             openHelperTab()
         } else if identifier == Self.updateCategory {
             openUpdate()
+        } else if identifier == Self.batteryServiceCategory {
+            openBatteryService()
         }
     }
 
-    /// A battery alert has no place to go (no category, FR-NOT-4 concerns the write path only).
+    /// Only a capacity drop below the service mark has somewhere to go: Apple's battery service page.
     func post(_ alert: BatteryAlert) {
         let content = UNMutableNotificationContent()
         content.title = Copy.alertTitle(alert)
         content.body = Copy.alertBody(alert)
+        if alert.pointsToBatteryService {
+            content.categoryIdentifier = Self.batteryServiceCategory
+        }
         centre.post(content)
     }
 

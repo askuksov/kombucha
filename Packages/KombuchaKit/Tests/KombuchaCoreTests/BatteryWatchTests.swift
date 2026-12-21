@@ -198,3 +198,12 @@ private func capacity(_ watch: inout BatteryWatch, _ percent: Int?, enabled: Boo
     let discharging = snapshot(level: 90, charging: true, dischargeActive: true)
     #expect(feed(&watch, through: 900, snapshot: discharging).isEmpty)
 }
+
+@Test func onlyADropBelowEightyPointsToService() {
+    #expect(BatteryAlert.healthDropped(from: 81, to: 79).pointsToBatteryService)
+    #expect(BatteryAlert.healthDropped(from: 79, to: 78).pointsToBatteryService)
+    #expect(!BatteryAlert.healthDropped(from: 81, to: 80).pointsToBatteryService)
+    #expect(!BatteryAlert.healthDropped(from: 92, to: 91).pointsToBatteryService)
+    #expect(!BatteryAlert.overheating(limitCelsius: 40).pointsToBatteryService)
+    #expect(!BatteryAlert.limitNotHeld(.standard).pointsToBatteryService)
+}

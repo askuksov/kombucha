@@ -65,6 +65,27 @@ func theCapacityPercentFloors(designCapacity: Int, nominal: Int, expected: Int) 
     #expect(failed.condition == .serviceRecommended)
 }
 
+@Test func theMarkIsBelowEighty() throws {
+    let atEighty = try #require(BatteryHealth.derive(values(nominalChargeCapacity: 6864)))
+    #expect(atEighty.maximumCapacityPercent == 80)
+    #expect(!atEighty.needsService)
+    let belowEighty = try #require(BatteryHealth.derive(values(nominalChargeCapacity: 6863)))
+    #expect(belowEighty.maximumCapacityPercent == 79)
+    #expect(belowEighty.needsService)
+}
+
+@Test func aPermanentFailureNeedsServiceAtAnyCapacity() throws {
+    let failed = try #require(BatteryHealth.derive(values(nominalChargeCapacity: 8579, permanentFailureStatus: 1)))
+    #expect(failed.maximumCapacityPercent == 100)
+    #expect(failed.needsService)
+}
+
+@Test func aHealthyBatteryNeedsNoService() throws {
+    let health = try #require(BatteryHealth.derive(values()))
+    #expect(health.maximumCapacityPercent == 92)
+    #expect(!health.needsService)
+}
+
 @Test func aMissingKeyGivesNoReading() {
     #expect(BatteryHealth.derive(values(cycleCount: nil)) == nil)
     #expect(BatteryHealth.derive(values(designCapacity: nil)) == nil)

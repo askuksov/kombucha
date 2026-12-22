@@ -16,11 +16,16 @@ threshold and resumes at the lower one, so the Mac runs from the adapter while t
 
 - **Charge range.** Set where charging stops (55–95%) and where it resumes (40–85%). Default 80% / 75%.
 - **Charge to 100% Once.** Suspends the range for one full charge, then returns to it by itself.
-- **Heat Protection.** Pauses charging at 40 °C and resumes at 37 °C.
-- **Menu bar panel.** Level, status, sliders and the protection switch; an optional percentage next to the icon.
+- **Heat Protection.** Pauses charging at 40 °C (104 °F) and resumes at 37 °C (99 °F).
+- **Menu bar panel.** Level, status, sliders and the protection switch; optionally the percentage, the time
+  left and the temperature next to the icon.
 - **History.** Seven- and thirty-day charts of the charge level, charging and Battery Rest periods, and
   the maximum capacity trend. Stored on your Mac only.
-- **Battery health.** Cycle count, maximum capacity, condition, temperature and live power readings.
+- **Battery health.** Cycle count, maximum capacity, capacity in mAh and Wh, manufacture date and age,
+  condition, temperature now and over the battery's life, and live power readings. When the battery needs
+  service, a link to Apple's battery service page.
+- **°C or °F.** Temperatures follow the unit macOS uses: the region, or System Settings → General →
+  Language & Region → Temperature.
 - **Notifications.** Full charge finished, protection stopped or resumed, capacity drop, hot battery,
   and a charge limit that is not holding.
 - **Discharge to the limit.** Switches the adapter off while the cable stays in, runs on the battery down to

@@ -31,7 +31,7 @@ private func snapshot(level: Double = 78, onAC: Bool = true, charging: Bool = fa
 ])
 func everyModeHasItsStatusLineAndExplanation(mode: Mode, status: String, explanation: String) {
     #expect(Copy.statusLine(mode, range) == status)
-    #expect(Copy.explanation(mode, range) == explanation)
+    #expect(Copy.explanation(mode, range, unit: .celsius) == explanation)
 }
 
 @Test(arguments: [
@@ -125,8 +125,9 @@ func everyFailureHasItsSentence(failure: ActionFailure, sentence: String) {
     let posix = Locale(identifier: "en_US_POSIX")
     let all = Copy.MenuBarFields(percentage: true, timeLeft: true, temperature: true)
     let onBattery = snapshot(onAC: false, timeToEmpty: .minutes(200), temperature: 31)
-    #expect(Copy.menuBarText(onBattery, fields: all, locale: posix) == "78%  3:20  31 °C")
-    #expect(Copy.menuBarText(onBattery, fields: Copy.MenuBarFields(temperature: true), locale: posix) == "31 °C")
+    #expect(Copy.menuBarText(onBattery, fields: all, locale: posix, unit: .celsius) == "78%  3:20  31 °C")
+    #expect(Copy.menuBarText(onBattery, fields: Copy.MenuBarFields(temperature: true), locale: posix,
+                             unit: .celsius) == "31 °C")
     #expect(Copy.menuBarText(onBattery, fields: Copy.MenuBarFields(), locale: posix) == nil)
     #expect(Copy.menuBarText(nil, fields: all, locale: posix) == nil)
 }
@@ -135,7 +136,7 @@ func everyFailureHasItsSentence(failure: ActionFailure, sentence: String) {
     let posix = Locale(identifier: "en_US_POSIX")
     let all = Copy.MenuBarFields(percentage: true, timeLeft: true, temperature: true)
     // On AC there is no estimate; while macOS calculates, the field waits; no reading, no temperature.
-    #expect(Copy.menuBarText(snapshot(temperature: 30), fields: all, locale: posix) == "78%  30 °C")
+    #expect(Copy.menuBarText(snapshot(temperature: 30), fields: all, locale: posix, unit: .celsius) == "78%  30 °C")
     #expect(Copy.menuBarText(snapshot(onAC: false, timeToEmpty: .calculating), fields: all, locale: posix) == "78%")
     #expect(Copy.menuBarText(snapshot(onAC: false, timeToEmpty: .minutes(1200)),
                              fields: Copy.MenuBarFields(timeLeft: true), locale: posix) == "20:00")
@@ -143,7 +144,7 @@ func everyFailureHasItsSentence(failure: ActionFailure, sentence: String) {
 
 @Test func healthValuesKeepTheirDecimals() {
     let posix = Locale(identifier: "en_US_POSIX")
-    #expect(Copy.temperature(30.13, locale: posix) == "30.1 °C")
+    #expect(Copy.temperature(30.13, locale: posix, unit: .celsius) == "30.1 °C")
     #expect(Copy.voltage(12.651, locale: posix) == "12.65 V")
     #expect(Copy.condition(.normal) == "Normal")
     #expect(Copy.condition(.serviceRecommended) == "Service recommended")
@@ -199,7 +200,7 @@ private func manufactured(_ year: Int, _ month: Int, _ day: Int, now: Date = kyi
     func row(_ minimum: Int, _ maximum: Int, _ average: Double, locale: String = "en_US") -> String {
         Copy.lifetimeTemperature(BatteryLifetimeTemperature(minimumCelsius: minimum, maximumCelsius: maximum,
                                                             averageCelsius: average),
-                                 locale: Locale(identifier: locale))
+                                 locale: Locale(identifier: locale), unit: .celsius)
     }
     #expect(row(7, 43, 24.8) == "7 to 43 °C · average 24.8 °C")
     #expect(row(-5, 43, 25.0) == "-5 to 43 °C · average 25.0 °C")
@@ -214,6 +215,52 @@ private func manufactured(_ year: Int, _ month: Int, _ day: Int, now: Date = kyi
     let strings = try #require(catalog?["strings"] as? [String: Any])
     for key in ["Lifetime Temperature", "%@ to %@ °C · average %@ °C"] {
         #expect(strings[key] != nil, "missing from the catalog: \(key)")
+    }
+}
+
+@Test func fahrenheitKeepsTheRoundingOfEachPlace() {
+    let posix = Locale(identifier: "en_US_POSIX")
+    let utc = TimeZone(identifier: "UTC")!
+    #expect(Copy.temperature(30.13, locale: posix, unit: .fahrenheit) == "86.2 °F")
+    let all = Copy.MenuBarFields(percentage: true, timeLeft: true, temperature: true)
+    let onBattery = snapshot(onAC: false, timeToEmpty: .minutes(200), temperature: 31)
+    #expect(Copy.menuBarText(onBattery, fields: all, locale: posix, unit: .fahrenheit) == "78%  3:20  88 °F")
+    func row(_ minimum: Int, _ maximum: Int, _ average: Double) -> String {
+        Copy.lifetimeTemperature(BatteryLifetimeTemperature(minimumCelsius: minimum, maximumCelsius: maximum,
+                                                            averageCelsius: average),
+                                 locale: Locale(identifier: "en_US"), unit: .fahrenheit)
+    }
+    #expect(row(7, 43, 24.8) == "45 to 109 °F · average 76.6 °F")
+    #expect(row(-5, 43, 25.0) == "23 to 109 °F · average 77.0 °F")
+    #expect(Copy.explanation(.heatPaused, range, unit: .fahrenheit)
+        == "The battery is at 104 °F or more, so Kombucha holds the charge. It continues at 99 °F or less.")
+    let full = HistoryDetail(start: Date(timeIntervalSince1970: 1_800_000_000), level: 83,
+                             lanes: [.charging, .onBattery], peakTemperatureCelsius: 31.5)
+    #expect(Copy.historyDetail(full, in: utc, locale: posix, unit: .fahrenheit)
+        == "2027-01-15 08:00 · 83% · Charging, On battery · Peak 88.7 °F")
+    #expect(Copy.alertBody(.overheating(limitCelsius: 40), locale: posix, unit: .fahrenheit)
+        == "The battery has stayed at 104.0 °F or above for 5 minutes.")
+}
+
+@Test func everyFahrenheitEntryMirrorsItsCelsiusEntry() throws {
+    let url = URL(filePath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
+        .appending(path: "Kombucha/Resources/Localizable.xcstrings")
+    let catalog = try JSONSerialization.jsonObject(with: Data(contentsOf: url)) as? [String: Any]
+    let strings = try #require(catalog?["strings"] as? [String: Any])
+    func values(_ key: String) throws -> [String: String] {
+        let entry = try #require(strings[key] as? [String: Any], "missing from the catalog: \(key)")
+        let localizations = try #require(entry["localizations"] as? [String: [String: Any]])
+        return localizations.compactMapValues { ($0["stringUnit"] as? [String: Any])?["value"] as? String }
+    }
+    for celsiusKey in ["%@ °C", "%@ to %@ °C · average %@ °C",
+                       "The battery is at %lld °C or more, so Kombucha holds the charge. It continues at %lld °C or less."] {
+        let celsius = try values(celsiusKey)
+        let fahrenheit = try values(celsiusKey.replacing("°C", with: "°F"))
+        #expect(Set(fahrenheit.keys) == Set(celsius.keys), "\(celsiusKey)")
+        for (language, value) in celsius {
+            #expect(value.contains("°C"), "\(language): \(value)")
+            #expect(fahrenheit[language] == value.replacing("°C", with: "°F"), "\(language): \(celsiusKey)")
+        }
     }
 }
 
@@ -333,7 +380,7 @@ private func manufactured(_ year: Int, _ month: Int, _ day: Int, now: Date = kyi
     #expect(Copy.alertBody(dropped) == "Maximum capacity is now 91%, down from 92%.")
     let hot = BatteryAlert.overheating(limitCelsius: 40)
     #expect(Copy.alertTitle(hot) == "Battery is hot")
-    #expect(Copy.alertBody(hot, locale: posix) == "The battery has stayed at 40.0 °C or above for 5 minutes.")
+    #expect(Copy.alertBody(hot, locale: posix, unit: .celsius) == "The battery has stayed at 40.0 °C or above for 5 minutes.")
     let limit = BatteryAlert.limitNotHeld(.standard)
     #expect(Copy.alertTitle(limit) == "Charge limit is not holding")
     #expect(Copy.alertBody(limit) == "The battery is still charging above your 80% limit.")
@@ -475,7 +522,8 @@ private func manufactured(_ year: Int, _ month: Int, _ day: Int, now: Date = kyi
     let posix = Locale(identifier: "en_US_POSIX")
     let moment = Date(timeIntervalSince1970: 1_800_000_000)
     let full = HistoryDetail(start: moment, level: 83, lanes: [.charging, .onBattery], peakTemperatureCelsius: 31.5)
-    #expect(Copy.historyDetail(full, in: utc, locale: posix) == "2027-01-15 08:00 · 83% · Charging, On battery · Peak 31.5 °C")
+    #expect(Copy.historyDetail(full, in: utc, locale: posix, unit: .celsius)
+        == "2027-01-15 08:00 · 83% · Charging, On battery · Peak 31.5 °C")
     let bare = HistoryDetail(start: moment, level: 70, lanes: [], peakTemperatureCelsius: nil)
     #expect(Copy.historyDetail(bare, in: utc, locale: posix) == "2027-01-15 08:00 · 70%")
     let gap = HistoryDetail(start: moment, level: nil, lanes: [], peakTemperatureCelsius: nil)

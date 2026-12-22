@@ -651,6 +651,136 @@
         }
       }
     },
+    "%@ °F" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ °F"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⁦%@°F⁩"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@°F"
+          }
+        }
+      }
+    },
     "%lld d" : {
       "localizations" : {
         "en" : {
@@ -20927,6 +21057,136 @@
         }
       }
     },
+    "The battery is at %lld °F or more, so Kombucha holds the charge. It continues at %lld °F or less." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The battery is at %1$lld °F or more, so Kombucha holds the charge. It continues at %2$lld °F or less."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Akku hat %1$lld °F oder mehr, daher pausiert Kombucha das Laden. Bei %2$lld °F oder weniger geht es weiter."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Акумулятор нагрівся до %1$lld °F або більше, тому Kombucha призупиняє заряджання. Воно продовжиться за %2$lld °F або менше."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La batterie est à %1$lld °F ou plus : Kombucha suspend la charge. Elle reprend à %2$lld °F ou moins."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La batería está a %1$lld °F o más, así que Kombucha detiene la carga. Continúa a %2$lld °F o menos."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "电池温度达到 %1$lld °F 或以上，因此 Kombucha 暂停充电。降至 %2$lld °F 或以下时继续。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッテリーが%1$lld °F以上のため、Kombuchaは充電を止めています。%2$lld °F以下になると再開します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "배터리가 %1$lld °F 이상이므로 Kombucha가 충전을 멈춥니다. %2$lld °F 이하가 되면 다시 충전합니다."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A bateria está a %1$lld °F ou mais, então o Kombucha pausa a carga. Ela é retomada a %2$lld °F ou menos."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La batteria è a %1$lld °F o più, quindi Kombucha sospende la carica. Riprende a %2$lld °F o meno."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電池溫度達到 %1$lld °F 或以上，因此 Kombucha 暫停充電。降至 %2$lld °F 或以下時繼續。"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bateria ma %1$lld °F lub więcej, więc Kombucha wstrzymuje ładowanie. Wznowi je przy %2$lld °F lub mniej."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pil sıcaklığı %1$lld °F veya üzerinde, bu yüzden Kombucha şarjı duraklatıyor. Şarj %2$lld °F veya altında devam eder."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De batterij is %1$lld °F of warmer, dus Kombucha pauzeert het opladen. Bij %2$lld °F of minder gaat het verder."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batteriet er %1$lld °F eller varmere, så Kombucha har sat opladningen på pause. Den fortsætter ved %2$lld °F eller derunder."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batteriet är %1$lld °F eller varmare, så Kombucha pausar laddningen. Den fortsätter vid %2$lld °F eller lägre."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batteriet holder %1$lld °F eller mer, så Kombucha har satt ladingen på pause. Den fortsetter ved %2$lld °F eller mindre."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Akun lämpötila on vähintään %1$lld °F, joten Kombucha pitää latauksen keskeytettynä. Lataus jatkuu, kun lämpötila on enintään %2$lld °F."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baterie má %1$lld °F nebo více, takže Kombucha nabíjení pozastavila. Nabíjení bude pokračovat při %2$lld °F nebo méně."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بلغت درجة حرارة البطارية ⁦%1$lld°F⁩ أو أكثر، لذا أوقف Kombucha الشحن مؤقتًا. ويُستأنف الشحن عند ⁦%2$lld°F⁩ أو أقل."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טמפרטורת הסוללה היא %1$lld°F או יותר, ולכן Kombucha משהה את הטעינה. הטעינה תתחדש ב-%2$lld°F או פחות."
+          }
+        }
+      }
+    },
     "The battery is still charging above your %lld%% limit." : {
       "localizations" : {
         "en" : {
@@ -25863,6 +26123,136 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "⁦%1$@⁩ עד ⁦%2$@°C⁩ · ממוצע ⁦%3$@°C⁩"
+          }
+        }
+      }
+    },
+    "%@ to %@ °F · average %@ °F" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ to %2$@ °F · average %3$@ °F"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ bis %2$@ °F · Mittel %3$@ °F"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "від %1$@ до %2$@ °F · середня %3$@ °F"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ à %2$@ °F · moyenne %3$@ °F"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "de %1$@ a %2$@ °F · media %3$@ °F"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ 至 %2$@ °F · 平均 %3$@ °F"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@〜%2$@ °F · 平均 %3$@ °F"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@~%2$@ °F · 평균 %3$@ °F"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "de %1$@ a %2$@ °F · média %3$@ °F"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "da %1$@ a %2$@ °F · media %3$@ °F"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ 至 %2$@ °F · 平均 %3$@ °F"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "od %1$@ do %2$@ °F · średnia %3$@ °F"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ ile %2$@ °F arası · ortalama %3$@ °F"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ tot %2$@ °F · gemiddeld %3$@ °F"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ til %2$@ °F · gennemsnit %3$@ °F"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ till %2$@ °F · genomsnitt %3$@ °F"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ til %2$@ °F · gjennomsnitt %3$@ °F"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@…%2$@ °F · keskiarvo %3$@ °F"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ až %2$@ °F · průměr %3$@ °F"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "من ⁦%1$@⁩ إلى ⁦%2$@°F⁩ · المتوسط ⁦%3$@°F⁩"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⁦%1$@⁩ עד ⁦%2$@°F⁩ · ממוצע ⁦%3$@°F⁩"
           }
         }
       }

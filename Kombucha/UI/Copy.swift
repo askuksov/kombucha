@@ -60,7 +60,7 @@ enum Copy {
         }
     }
 
-    static func explanation(_ mode: Mode, _ range: Thresholds) -> String {
+    static func explanation(_ mode: Mode, _ range: Thresholds, unit: TemperatureUnit = .current) -> String {
         switch mode {
         case .protected:
             String(localized: "Your Mac is running straight from the adapter — nothing is wrong with the charger. The battery rests until it reaches \(range.lower)%.")
@@ -73,9 +73,20 @@ enum Copy {
         case .onBattery:
             String(localized: "Running on the battery. Protection resumes when you plug the adapter back in.")
         case .heatPaused:
-            String(localized: "The battery is at \(Int(HeatPolicy.pauseCelsius)) °C or more, so Kombucha holds the charge. It continues at \(Int(HeatPolicy.resumeCelsius)) °C or less.")
+            heatPauseExplanation(unit)
         case .discharging:
             String(localized: "The adapter stays connected but is switched off until the battery reaches \(range.upper)%. Kombucha switches it back on then, before your Mac sleeps, or when you quit.")
+        }
+    }
+
+    private static func heatPauseExplanation(_ unit: TemperatureUnit) -> String {
+        let pause = unit.wholeDegrees(Int(HeatPolicy.pauseCelsius))
+        let resume = unit.wholeDegrees(Int(HeatPolicy.resumeCelsius))
+        return switch unit {
+        case .celsius:
+            String(localized: "The battery is at \(pause) °C or more, so Kombucha holds the charge. It continues at \(resume) °C or less.")
+        case .fahrenheit:
+            String(localized: "The battery is at \(pause) °F or more, so Kombucha holds the charge. It continues at \(resume) °F or less.")
         }
     }
 
@@ -189,8 +200,10 @@ enum Copy {
     }
 
     /// The text beside the menu bar symbol: level, time left, temperature, in that order, each only when switched
-    /// on and known. Nil when nothing is to show. Built from the snapshot only, so it changes when a shown value does.
-    static func menuBarText(_ snapshot: ChargeSnapshot?, fields: MenuBarFields, locale: Locale = .current) -> String? {
+    /// on and known. Nil when nothing is to show. Built from the snapshot and the unit macOS uses; the
+    /// menu bar label passes the unit itself and follows a switch of the Temperature setting.
+    static func menuBarText(_ snapshot: ChargeSnapshot?, fields: MenuBarFields, locale: Locale = .current,
+                            unit: TemperatureUnit = .current) -> String? {
         guard let snapshot else { return nil }
         var parts: [String] = []
         if fields.percentage {
@@ -201,7 +214,7 @@ enum Copy {
             parts.append(Duration.seconds(minutes * 60).formatted(.time(pattern: .hourMinute).locale(locale)))
         }
         if fields.temperature, let celsius = snapshot.temperatureCelsius {
-            parts.append(menuBarTemperature(celsius, locale: locale))
+            parts.append(menuBarTemperature(celsius, locale: locale, unit: unit))
         }
         return parts.isEmpty ? nil : parts.joined(separator: "  ")
     }
@@ -286,21 +299,32 @@ enum Copy {
     }
 
     /// Whole degrees for the menu bar, through the same catalog entry as the Battery tab's value.
-    static func menuBarTemperature(_ celsius: Int, locale: Locale = .current) -> String {
-        let value = celsius.formatted(.number.locale(locale))
-        return String(localized: "\(value) °C")
+    static func menuBarTemperature(_ celsius: Int, locale: Locale = .current,
+                                   unit: TemperatureUnit = .current) -> String {
+        withUnit(unit.wholeDegrees(celsius).formatted(.number.locale(locale)), unit)
     }
-    static func temperature(_ celsius: Double, locale: Locale = .current) -> String {
-        let value = celsius.formatted(.number.precision(.fractionLength(1)).locale(locale))
-        return String(localized: "\(value) °C")
+    static func temperature(_ celsius: Double, locale: Locale = .current, unit: TemperatureUnit = .current) -> String {
+        withUnit(unit.degrees(celsius).formatted(.number.precision(.fractionLength(1)).locale(locale)), unit)
+    }
+
+    /// A formatted number with its unit; each unit has its own catalog entry.
+    private static func withUnit(_ value: String, _ unit: TemperatureUnit) -> String {
+        switch unit {
+        case .celsius: String(localized: "\(value) °C")
+        case .fahrenheit: String(localized: "\(value) °F")
+        }
     }
 
     /// Lowest and highest in whole degrees, the average with one decimal, as the battery keeps them.
-    static func lifetimeTemperature(_ value: BatteryLifetimeTemperature, locale: Locale = .current) -> String {
-        let minimum = value.minimumCelsius.formatted(.number.locale(locale))
-        let maximum = value.maximumCelsius.formatted(.number.locale(locale))
-        let average = value.averageCelsius.formatted(.number.precision(.fractionLength(1)).locale(locale))
-        return String(localized: "\(minimum) to \(maximum) °C · average \(average) °C")
+    static func lifetimeTemperature(_ value: BatteryLifetimeTemperature, locale: Locale = .current,
+                                    unit: TemperatureUnit = .current) -> String {
+        let minimum = unit.wholeDegrees(value.minimumCelsius).formatted(.number.locale(locale))
+        let maximum = unit.wholeDegrees(value.maximumCelsius).formatted(.number.locale(locale))
+        let average = unit.degrees(value.averageCelsius).formatted(.number.precision(.fractionLength(1)).locale(locale))
+        return switch unit {
+        case .celsius: String(localized: "\(minimum) to \(maximum) °C · average \(average) °C")
+        case .fahrenheit: String(localized: "\(minimum) to \(maximum) °F · average \(average) °F")
+        }
     }
 
     static func voltage(_ volts: Double, locale: Locale = .current) -> String {
@@ -365,18 +389,18 @@ enum Copy {
         }
     }
 
-    static func peakTemperature(_ celsius: Double, locale: Locale = .current) -> String {
-        String(localized: "Peak \(temperature(celsius, locale: locale))")
+    static func peakTemperature(_ celsius: Double, locale: Locale = .current, unit: TemperatureUnit = .current) -> String {
+        String(localized: "Peak \(temperature(celsius, locale: locale, unit: unit))")
     }
 
     /// The pointer row: `time · level · states · Peak`, or `time · No data`.
     static func historyDetail(_ detail: HistoryDetail, in zone: TimeZone = .current,
-                              locale: Locale = .current) -> String {
+                              locale: Locale = .current, unit: TemperatureUnit = .current) -> String {
         var parts = [timestamp(detail.start, in: zone)]
         guard let level = detail.level else { return (parts + [legendNoData]).joined(separator: " · ") }
         parts.append(percent(level))
         if !detail.lanes.isEmpty { parts.append(detail.lanes.map(laneName).joined(separator: ", ")) }
-        if let peak = detail.peakTemperatureCelsius { parts.append(peakTemperature(peak, locale: locale)) }
+        if let peak = detail.peakTemperatureCelsius { parts.append(peakTemperature(peak, locale: locale, unit: unit)) }
         return parts.joined(separator: " · ")
     }
 
@@ -478,14 +502,14 @@ enum Copy {
         }
     }
 
-    static func alertBody(_ alert: BatteryAlert, locale: Locale = .current) -> String {
+    static func alertBody(_ alert: BatteryAlert, locale: Locale = .current, unit: TemperatureUnit = .current) -> String {
         switch alert {
         case .healthDropped(let from, let to) where alert.pointsToBatteryService:
             String(localized: "Maximum capacity is now \(to)%, down from \(from)%. Click to read about battery service.")
         case .healthDropped(let from, let to):
             String(localized: "Maximum capacity is now \(to)%, down from \(from)%.")
         case .overheating(let limit):
-            String(localized: "The battery has stayed at \(temperature(limit, locale: locale)) or above for 5 minutes.")
+            String(localized: "The battery has stayed at \(temperature(limit, locale: locale, unit: unit)) or above for 5 minutes.")
         case .limitNotHeld(let range):
             String(localized: "The battery is still charging above your \(range.upper)% limit.")
         }

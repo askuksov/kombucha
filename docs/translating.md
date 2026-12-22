@@ -31,8 +31,10 @@ empty.
 
 Arabic and Hebrew mirror the interface by themselves; only the two History charts keep time running left to right. A
 range such as `%1$lld–%2$lld%%` or a command inside a right-to-left sentence is wrapped in the invisible marks U+2066
-and U+2069, or it would be shown reversed. Arabic also wraps `°C` values and puts U+200E on both sides of the dash in
-a range, because Arabic digits reverse around it.
+and U+2069, or it would be shown reversed. Arabic also wraps `°C` and `°F` values and puts U+200E on both sides of the
+dash in a range, because Arabic digits reverse around it.
+
+Each `°F` entry is its `°C` entry with `°C` replaced by `°F` and nothing else changed; a test checks it.
 
 ## 4. What not to translate
 
